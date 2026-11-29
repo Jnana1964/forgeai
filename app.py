@@ -36,7 +36,7 @@ if not st.session_state.get("entered"):
 <style>
 #MainMenu, footer, header[data-testid="stHeader"] {display:none !important;}
 [data-testid="stMainBlockContainer"], .block-container {max-width: 860px !important;}
-.fs {margin: 22vh 0 1.6rem 0;}
+.fs {margin: 11vh 0 1.6rem 0;}
 .fs .logo {width:46px; height:46px; border-radius:11px; background:#ffffff; color:#000; font-weight:800; font-size:1.35rem;
            display:flex; align-items:center; justify-content:center; margin-bottom:1.6rem;}
 .fs .type {font-family: ui-monospace, 'JetBrains Mono', Consolas, monospace; font-size: 2.1rem; color:#a3a3a3; white-space:nowrap;
