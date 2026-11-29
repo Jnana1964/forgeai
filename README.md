@@ -12,7 +12,7 @@ Brief → Interview → Ground → Generate → Test → Judge → **Fix** → R
 
 **Generates the agent. Tests it like a QA engineer. Reports what still fails.**
 
-🚀 [Live app](https://forgeai-jnana.streamlit.app) · 🌐 [Live run reports](https://forgeai-omega-one.vercel.app) · 🎬 [Demo video](VIDEO_LINK_HERE) · 📊 [HR run report](runs/hr_policy/REPORT.md) · 📦 [Spares run report](runs/ship_spares/REPORT.md) · 📘 [How it works](#how-the-nine-requirements-are-met)
+🚀 [Live app](https://forgeai-jnana.streamlit.app) · 🌐 [Live run reports](https://forgeai-omega-one.vercel.app) · 🎬 [Demo video](https://youtu.be/jCs2fepKXSs) · 📊 [HR run report](runs/hr_policy/REPORT.md) · 📦 [Spares run report](runs/ship_spares/REPORT.md) · 📘 [How it works](#how-the-nine-requirements-are-met)
 
 _A factory that claims 100% is suspicious. This one explains its 95%._
 
