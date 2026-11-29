@@ -5,6 +5,8 @@
 from __future__ import annotations
 
 import json
+import os
+import re
 import tempfile
 import time
 from pathlib import Path
@@ -19,6 +21,27 @@ from forgeai.llm import AuthError, BudgetExceeded, LLMError, QuotaExhausted
 ROOT = Path(__file__).resolve().parent
 RUNS = ROOT / "runs"
 DEMOS = ROOT / "demos"
+
+# Public deployment guard (set FORGEAI_PUBLIC=1 in the host's secrets). Every visitor shares one free API quota,
+# so full factory builds are capped per day and chat questions per session. Nothing here changes local use.
+PUBLIC = os.getenv("FORGEAI_PUBLIC", "0") == "1"
+DAILY_BUILDS = int(os.getenv("FORGEAI_DAILY_BUILDS", "2"))
+CHAT_LIMIT = int(os.getenv("FORGEAI_CHAT_LIMIT", "20"))
+MAX_FILES, MAX_MB = 6, 10
+
+
+def _build_counter() -> Path:
+    return Path(tempfile.gettempdir()) / f"forgeai_builds_{time.strftime('%Y%m%d', time.gmtime())}"
+
+
+def builds_today() -> int:
+    f = _build_counter()
+    return int(f.read_text()) if f.exists() else 0
+
+
+def safe_name(name: str) -> str:
+    """Run names become folder names: keep letters, digits, dot, dash and underscore only."""
+    return re.sub(r"[^A-Za-z0-9._-]", "_", name).strip("._") or "my_agent"
 
 st.set_page_config(page_title="ForgeAI", layout="wide")
 st.markdown(
@@ -73,6 +96,11 @@ st.markdown("<style>[data-testid=\"stMainBlockContainer\"], .block-container {ma
 st.title("ForgeAI")
 st.caption("Turns a one paragraph brief and a folder of documents into a tested agent, with an honest report of what still fails.")
 
+if PUBLIC:
+    st.info("Live demo on a shared free API quota. Chat with the two generated agents works right away. "
+            f"A full factory build takes several minutes and is limited to {DAILY_BUILDS} per day; "
+            "the finished runs are always in Run artifacts.")
+
 tab_factory, tab_chat, tab_runs = st.tabs(["Factory", "Chat with an agent", "Run artifacts"])
 
 with tab_factory:
@@ -83,17 +111,25 @@ with tab_factory:
     uploads = st.file_uploader("Documents (pdf, docx, txt, md, csv)", accept_multiple_files=True) if demo == "(upload my own)" else None
     name = st.text_input("Run name", value=(demo if demo != "(upload my own)" else "my_agent") + time.strftime("_%m%d_%H%M"))
     tournament = st.checkbox("Prompt tournament (two candidate prompts, eval picks the winner; costs one extra dev eval)")
-    if st.button("Build agent", type="primary", disabled=not brief.strip()):
+    capped = PUBLIC and builds_today() >= DAILY_BUILDS
+    if capped:
+        st.warning("Today's live builds are used up. Chat with the generated agents, read the finished runs in Run artifacts, or run it locally (see the README).")
+    if st.button("Build agent", type="primary", disabled=capped or not brief.strip()):
         if demo == "(upload my own)":
             if not uploads:
                 st.error("Upload at least one document.")
                 st.stop()
+            if PUBLIC and (len(uploads) > MAX_FILES or sum(f.size for f in uploads) > MAX_MB * 1024 * 1024):
+                st.error(f"The live demo accepts up to {MAX_FILES} files and {MAX_MB} MB in total.")
+                st.stop()
             docs_dir = Path(tempfile.mkdtemp())
             for f in uploads:
-                (docs_dir / f.name).write_bytes(f.getbuffer())
+                (docs_dir / Path(f.name).name).write_bytes(f.getbuffer())
         else:
             docs_dir = DEMOS / demo / "docs"
-        out = RUNS / name
+        if PUBLIC:
+            _build_counter().write_text(str(builds_today() + 1))
+        out = RUNS / safe_name(name)
         lines: list[str] = []
         box = st.status("Running the factory...", expanded=True)
         holder = box.empty()
@@ -133,7 +169,10 @@ with tab_chat:
         st.caption(f"{d['name']} on {agent.llm.name}: definition v{d['lineage']['version']}, tools {', '.join(t['name'] for t in d['tools']) or 'none'}, {len(agent.docs)} documents")
         for m in st.session_state.history:
             st.chat_message(m["role"]).write(m["display"])
-        q = st.chat_input("Ask the agent")
+        asked = len(st.session_state.history) // 2
+        if PUBLIC and asked >= CHAT_LIMIT:
+            st.info(f"This session has asked {CHAT_LIMIT} questions, the live demo limit. Refresh the page to start a new one.")
+        q = st.chat_input("Ask the agent", disabled=PUBLIC and asked >= CHAT_LIMIT)
         if q:
             st.chat_message("user").write(q)
             try:
