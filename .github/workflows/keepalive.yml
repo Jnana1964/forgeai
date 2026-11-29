@@ -1,0 +1,33 @@
+name: keep live app awake
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+jobs:
+  visit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright==1.48.0 && python -m playwright install --with-deps chromium
+      - name: open the app
+        run: |
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          url = "https://forgeai-jnana.streamlit.app"
+          with sync_playwright() as p:
+              b = p.chromium.launch()
+              pg = b.new_page()
+              pg.goto(url, timeout=60000)
+              pg.wait_for_timeout(8000)
+              wake = pg.get_by_role("button", name="Yes, get this app back up!")
+              if wake.count():
+                  wake.first.click()
+                  print("app was asleep, wake requested")
+                  pg.wait_for_timeout(60000)
+              else:
+                  print("app is awake")
+              b.close()
+          PY
