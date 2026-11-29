@@ -21,7 +21,57 @@ RUNS = ROOT / "runs"
 DEMOS = ROOT / "demos"
 
 st.set_page_config(page_title="ForgeAI", layout="wide")
-st.title("ForgeAI: the agent that builds agents")
+st.markdown(
+    """<style>
+button[kind="primary"], button[data-testid="stBaseButton-primary"], button[data-testid="stBaseButton-primaryFormSubmit"] {background:#ffffff !important; color:#000000 !important; border:1px solid #ffffff !important;}
+button[kind="primary"] p, button[data-testid="stBaseButton-primary"] p {color:#000000 !important; font-weight:600;}
+button[kind="primary"]:hover {background:#d4d4d4 !important;}
+</style>""",
+    unsafe_allow_html=True,
+)
+
+if not st.session_state.get("entered"):
+    st.markdown(
+        """
+<style>
+#MainMenu, footer, header[data-testid="stHeader"] {display:none !important;}
+[data-testid="stMainBlockContainer"], .block-container {max-width: 860px !important;}
+.fs {margin: 22vh 0 1.6rem 0;}
+.fs .logo {width:46px; height:46px; border-radius:11px; background:#ffffff; color:#000; font-weight:800; font-size:1.35rem;
+           display:flex; align-items:center; justify-content:center; margin-bottom:1.6rem;}
+.fs .type {font-family: ui-monospace, 'JetBrains Mono', Consolas, monospace; font-size: 2.1rem; color:#a3a3a3; white-space:nowrap;
+           overflow:hidden; border-right: 3px solid #ffffff; width: 0; animation: typing 1.6s steps(19, end) .3s forwards, caret .5s step-end 4, caretoff .1s linear 2.1s forwards;}
+.fs .type b {color:#ffffff; font-weight:800;}
+.fs .sub {color:#a3a3a3; font-size:1.02rem; line-height:1.6; margin-top:1.2rem; max-width:560px; opacity:0; animation: fade .6s ease 2s forwards;}
+.fs .meta {font-family: ui-monospace, Consolas, monospace; color:#737373; font-size:.78rem; margin-top:1.4rem; opacity:0; animation: fade .6s ease 2.3s forwards;}
+@keyframes typing {from {width:0} to {width:19ch}}
+@keyframes caret {50% {border-color: transparent}}
+@keyframes caretoff {to {border-color: transparent}}
+@keyframes fade {to {opacity:1}}
+</style>
+<div class="fs">
+  <div class="logo">F</div>
+  <div class="type">welcome to <b>ForgeAI</b></div>
+  <div class="sub">Write one paragraph and hand over a folder of documents.<br>ForgeAI generates the agent, tests it, fixes what fails and reports what still does.</div>
+  <div class="meta">2 demo runs · 16 tests passing · runs on open models</div>
+  <div class="meta" style="margin-top:2.6rem; animation-delay:2.8s">click to begin</div>
+</div>
+""",
+        unsafe_allow_html=True,
+    )
+    # the whole screen is one transparent button: a click anywhere opens the app
+    st.markdown(
+        "<style>.st-key-enter_anywhere button {position:fixed; inset:0; width:100vw; height:100vh; opacity:0; z-index:9999; cursor:pointer;}</style>",
+        unsafe_allow_html=True,
+    )
+    if st.button("open", key="enter_anywhere"):
+        st.session_state.entered = True
+        st.rerun()
+    st.stop()
+
+st.markdown("<style>[data-testid=\"stMainBlockContainer\"], .block-container {max-width: 1000px !important; padding-top: 2.2rem !important; padding-left: 2rem !important; padding-right: 2rem !important;}</style>", unsafe_allow_html=True)
+st.title("ForgeAI")
+st.caption("Turns a one paragraph brief and a folder of documents into a tested agent, with an honest report of what still fails.")
 
 tab_factory, tab_chat, tab_runs = st.tabs(["Factory", "Chat with an agent", "Run artifacts"])
 
@@ -65,20 +115,32 @@ with tab_chat:
     if not defs:
         st.info("No generated agents yet. Build one in the Factory tab or with the CLI.")
     else:
-        choice = st.selectbox("Agent", defs, format_func=lambda p: p.parent.name)
-        if st.session_state.get("agent_path") != str(choice):
-            st.session_state.agent_path = str(choice)
-            st.session_state.agent = load_agent(choice, Settings())
+        c1, c2 = st.columns(2)
+        choice = c1.selectbox("Agent", defs, format_func=lambda p: p.parent.name)
+        model = c2.selectbox(
+            "Run on model",
+            ["(model in the definition)", "groq:openai/gpt-oss-20b", "groq:openai/gpt-oss-120b", "groq:qwen/qwen3.8-27b"],
+            help="Any generated definition runs on any model; switch if one model's daily quota is used up.",
+        )
+        override = None if model.startswith("(") else model
+        key = f"{choice}|{override}"
+        if st.session_state.get("agent_key") != key:
+            st.session_state.agent_key = key
+            st.session_state.agent = load_agent(choice, Settings(), override)
             st.session_state.history = []
         agent = st.session_state.agent
         d = agent.defn
-        st.caption(f"{d['name']}: definition v{d['lineage']['version']}, tools {', '.join(t['name'] for t in d['tools']) or 'none'}, {len(agent.docs)} documents")
+        st.caption(f"{d['name']} on {agent.llm.name}: definition v{d['lineage']['version']}, tools {', '.join(t['name'] for t in d['tools']) or 'none'}, {len(agent.docs)} documents")
         for m in st.session_state.history:
             st.chat_message(m["role"]).write(m["display"])
         q = st.chat_input("Ask the agent")
         if q:
             st.chat_message("user").write(q)
-            r = agent.ask(q, [{"role": m["role"], "content": m["content"]} for m in st.session_state.history])
+            try:
+                r = agent.ask(q, [{"role": m["role"], "content": m["content"]} for m in st.session_state.history])
+            except Exception as e:
+                st.error(f"Model call failed: {e}. Try another model in the picker above.")
+                st.stop()
             shown = format_reply(r)
             st.chat_message("assistant").write(shown)
             st.session_state.history += [{"role": "user", "content": q, "display": q}, {"role": "assistant", "content": r["answer"], "display": shown}]
