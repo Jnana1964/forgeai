@@ -72,6 +72,10 @@ def repl(definition_path: str, settings: Settings, question: str | None = None, 
             for doc in agent.docs:
                 print(f"  {doc.doc_id} ({doc.kind})")
             continue
-        r = agent.ask(q, history)
+        try:
+            r = agent.ask(q, history)
+        except Exception as e:  # never drop the user out of the chat on a provider error
+            print(f"agent> (error: {e})\n")
+            continue
         print("agent> " + format_reply(r) + "\n")
         history += [{"role": "user", "content": q}, {"role": "assistant", "content": r["answer"]}]

@@ -165,6 +165,27 @@ def _parse_retry_after(resp: requests.Response) -> float:
     return 10.0
 
 
+def _salvage_failed_generation(resp: requests.Response) -> str | None:
+    try:
+        gen = resp.json().get("error", {}).get("failed_generation")
+    except Exception:
+        return None
+    if not gen:
+        return None
+    try:
+        obj = json.loads(gen) if isinstance(gen, str) else gen
+    except Exception:
+        return gen if isinstance(gen, str) else None
+    if isinstance(obj, dict) and "arguments" in obj:
+        args = obj["arguments"]
+        if isinstance(args, str):
+            return args
+        if isinstance(args, dict) and obj.get("name") and obj.get("name") not in args and obj["name"] != "tool_calls" and "tool_calls" not in args:
+            return json.dumps({"tool_calls": [{"tool": obj["name"], "args": args}]})
+        return json.dumps(args)
+    return json.dumps(obj)
+
+
 class LLM:
     def __init__(self, spec: str, role: str, settings: Settings, budget: Budget, log_path: Path | None = None):
         self.spec = ModelSpec.parse(spec)
@@ -282,6 +303,12 @@ class LLM:
                     raise LLMError(f"{task}: server error {resp.status_code}: {resp.text[:300]}")
                 time.sleep(3 * attempts)
                 continue
+            if resp.status_code == 400 and "tool_use_failed" in resp.text:
+                # Some hosted models emit our JSON as a native tool call; the provider rejects it but returns
+                # the generation. Recover the JSON the model meant to send instead of failing the request.
+                salvaged = _salvage_failed_generation(resp)
+                if salvaged is not None:
+                    return salvaged, est
             if resp.status_code == 400:
                 txt = resp.text.lower()
                 dropped = False

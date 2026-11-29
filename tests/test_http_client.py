@@ -83,3 +83,26 @@ def test_auth_error_is_fatal(monkeypatch, tmp_path):
     with pytest.raises(AuthError):
         llm.chat_json([{"role": "user", "content": "json"}], "t")
     srv.shutdown()
+
+
+def test_tool_use_failed_is_salvaged(monkeypatch, tmp_path):
+    srv = _server()
+    monkeypatch.setitem(PROVIDERS, "openai_compat", {"base_url": f"http://127.0.0.1:{srv.server_port}/v1", "key_env": None, "tpm": 10**6, "rpm": 10**6})
+    s = Settings().with_overrides(cache_enabled=False, cache_dir=str(tmp_path))
+    llm = LLM("openai_compat:openai/gpt-oss-20b", "agent", s, Budget(limit=10**6))
+    gen = json.dumps({"name": "tool_calls", "arguments": {"tool_calls": [{"tool": "calculator", "args": {"expression": "3 * 1840.00"}}]}})
+    SCRIPT[:] = [(400, "Tool choice is none, but model called a tool", {})]
+    # the fake server puts the message under error.message; add failed_generation too
+    orig = Handler.do_POST
+
+    def do_post(self):
+        body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+        SCRIPT.pop(0)
+        self.send_response(400)
+        self.end_headers()
+        self.wfile.write(json.dumps({"error": {"message": "Tool choice is none, but model called a tool", "code": "tool_use_failed", "failed_generation": gen}}).encode())
+
+    monkeypatch.setattr(Handler, "do_POST", do_post)
+    out = llm.chat_json([{"role": "user", "content": "json"}], "t")
+    assert out == {"tool_calls": [{"tool": "calculator", "args": {"expression": "3 * 1840.00"}}]}
+    srv.shutdown()
