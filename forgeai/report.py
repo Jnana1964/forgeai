@@ -34,7 +34,10 @@ def build_report(ctx: dict) -> str:
     opt, cases, budget, models = ctx["optimization"], ctx["cases"], ctx["budget"], ctx["models"]
     final = opt["score"]
     L = [f"# ForgeAI report: {defn['name']}", ""]
-    L += [f"Run: `{ctx['run_dir']}`  Started: {ctx['started']}  Duration: {ctx['duration_min']:.1f} min  Mode: {ctx['mode']}", ""]
+    dur = f"{ctx['duration_min']:.1f} min"
+    if budget["used"] == 0 and budget["cache_hits"]:
+        dur += " (report regenerated from cached model responses; the original run's timing is in llm_calls.jsonl of that run)"
+    L += [f"Run: `{ctx['run_dir']}`  Started: {ctx['started']}  Duration: {dur}  Mode: {ctx['mode']}", ""]
     L += ["## Verdict", ""]
     L += [
         f"Final agent (definition v{defn['lineage']['version']}) passes **{final['passed']} of {final['total']}** generated cases ({_pct(final['overall'])}): "

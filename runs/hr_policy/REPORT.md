@@ -1,6 +1,6 @@
 # ForgeAI report: HRPolicyAssistant
 
-Run: `runs/hr_policy`  Started: 2026-11-29T20:10:52  Duration: 0.0 min  Mode: unattended
+Run: `runs/hr_policy`  Started: 2026-11-29T23:09:19  Duration: 0.0 min (report regenerated from cached model responses; the original run's timing is in llm_calls.jsonl of that run)  Mode: unattended
 
 ## Verdict
 

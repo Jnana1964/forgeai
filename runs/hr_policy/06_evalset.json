@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:10:53",
+  "generated_at": "2026-11-29T23:09:20",
   "generator_model": "groq:openai/gpt-oss-120b",
   "prompts": "see prompts/eval_*.md",
   "cases": [
