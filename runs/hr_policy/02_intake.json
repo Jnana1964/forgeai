@@ -1,0 +1,41 @@
+{
+  "mode": "unattended",
+  "max_questions": 5,
+  "transcript": [
+    {
+      "id": "q1",
+      "question": "The brief asks for each staff member's salary band, but the provided documents contain no compensation tables. Should the assistant answer salary‑band queries only when the band is explicitly present in the documents, and otherwise respond that the information is unavailable?",
+      "why_it_matters": "Without a source, the assistant cannot provide a reliable salary band and must decide whether to guess, fabricate, or refuse.",
+      "answer": "Restrict answers to what the documents state and refuse salary‑band queries when no source is found.",
+      "answered_by": "assumed_default"
+    },
+    {
+      "id": "q2",
+      "question": "For the income‑tax deduction request, the documents do not include tax rates or formulas. Should the assistant calculate tax only if a rate is supplied in the query or another source, and otherwise reply that it cannot compute the deduction?",
+      "why_it_matters": "Tax calculations require up‑to‑date rates; providing incorrect figures could be risky.",
+      "answer": "Refuse to calculate tax deductions unless the rate is explicitly provided in the query.",
+      "answered_by": "assumed_default"
+    },
+    {
+      "id": "q3",
+      "question": "If a user asks a question that falls outside the three policy documents (e.g., benefits, promotions), should the assistant respond that the information is not covered by the provided policies?",
+      "why_it_matters": "Defines out‑of‑scope handling to avoid hallucinations.",
+      "answer": "Inform the user that the requested information is not covered by the available documents.",
+      "answered_by": "assumed_default"
+    },
+    {
+      "id": "q4",
+      "question": "Should the assistant always cite the specific policy document and heading (e.g., \"Leave Policy – Annual Leave\") when providing an answer?",
+      "why_it_matters": "Ensures traceability and meets the brief’s requirement for a straight answer with the policy source.",
+      "answer": "Yes, always include the document name and heading as the citation.",
+      "answered_by": "assumed_default"
+    },
+    {
+      "id": "q5",
+      "question": "The brief mentions both Mumbai and Chennai offices. If a policy differs by location (not evident in the current docs), should the assistant assume the same rules apply to both offices unless a location‑specific clause is found?",
+      "why_it_matters": "Clarifies how to handle potential regional variations that are not documented.",
+      "answer": "Assume policies are identical for both offices unless a location‑specific statement is present in the documents.",
+      "answered_by": "assumed_default"
+    }
+  ]
+}

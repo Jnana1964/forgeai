@@ -1,0 +1,37 @@
+part_no,description,equipment,maker,unit_price_usd,min_order_qty,lead_time_days,supplier_id,criticality,hub_stock_singapore_snapshot
+ME-FV-1102,Fuel valve nozzle,Main engine MAN B&W 6S50ME-C,MAN Energy Solutions,1840.00,2,28,S01,A,4
+ME-FV-1103,Fuel valve spindle guide,Main engine MAN B&W 6S50ME-C,MAN Energy Solutions,2310.00,1,35,S01,A,1
+ME-PR-2201,Piston ring set (4 rings),Main engine MAN B&W 6S50ME-C,MAN Energy Solutions,3950.00,1,42,S01,A,0
+ME-EV-3301,Exhaust valve spindle,Main engine MAN B&W 6S50ME-C,MAN Energy Solutions,7420.00,1,56,S01,A,0
+ME-CL-3305,Cylinder liner O-ring kit,Main engine MAN B&W 6S50ME-C,MAN Energy Solutions,265.00,5,21,S02,B,12
+ME-ST-4410,Starting air valve overhaul kit,Main engine MAN B&W 6S50ME-C,MAN Energy Solutions,980.00,1,30,S01,B,2
+AE-FI-1201,Fuel injector complete,Auxiliary engine Yanmar 6EY18ALW,Yanmar,1120.00,1,21,S02,A,3
+AE-FP-1210,Fuel injection pump element,Auxiliary engine Yanmar 6EY18ALW,Yanmar,1460.00,1,25,S02,A,1
+AE-TC-1505,Turbocharger cartridge assembly,Auxiliary engine Yanmar 6EY18ALW,Yanmar,6890.00,1,49,S02,A,0
+AE-GK-1520,Cylinder head gasket,Auxiliary engine Yanmar 6EY18ALW,Yanmar,145.00,6,14,S02,B,18
+AE-LF-1530,Lube oil filter element,Auxiliary engine Yanmar 6EY18ALW,Yanmar,38.50,12,7,S02,C,60
+PU-BS-2101,Bowl seal ring,Fuel oil purifier Alfa Laval MOPX 207,Alfa Laval,92.00,4,10,S02,B,16
+PU-MS-2105,Major service kit,Fuel oil purifier Alfa Laval MOPX 207,Alfa Laval,2180.00,1,18,S02,B,2
+PU-GS-2110,Gravity disc set,Fuel oil purifier Alfa Laval MOPX 207,Alfa Laval,410.00,1,18,S02,C,3
+PU-VB-2120,Vertical shaft bearing,Fuel oil purifier Alfa Laval MOPX 207,Alfa Laval,640.00,2,20,S01,B,2
+AC-VP-3101,Valve plate assembly LP stage,Main air compressor Sperre HV2/200,Sperre,760.00,1,24,S01,A,2
+AC-VP-3102,Valve plate assembly HP stage,Main air compressor Sperre HV2/200,Sperre,845.00,1,24,S01,A,1
+AC-PR-3110,Piston ring kit,Main air compressor Sperre HV2/200,Sperre,315.00,2,21,S01,B,4
+AC-UL-3120,Unloader valve,Main air compressor Sperre HV2/200,Sperre,290.00,1,21,S01,B,2
+BP-MS-4101,Mechanical seal,Ballast pump Shinko GVD200,Shinko,1325.00,1,32,S02,A,1
+BP-IM-4105,Impeller bronze,Ballast pump Shinko GVD200,Shinko,2490.00,1,45,S02,B,0
+BP-WR-4110,Wear ring set,Ballast pump Shinko GVD200,Shinko,360.00,1,30,S02,C,2
+FW-PL-5101,Plate heat exchanger gasket set,Fresh water generator Alfa Laval JWP-26,Alfa Laval,980.00,1,20,S02,B,1
+FW-EJ-5110,Ejector nozzle,Fresh water generator Alfa Laval JWP-26,Alfa Laval,430.00,1,20,S02,C,2
+BO-BN-6101,Burner nozzle,Auxiliary boiler Aalborg OM,Alfa Laval Aalborg,225.00,2,15,S02,A,4
+BO-IG-6110,Ignition electrode set,Auxiliary boiler Aalborg OM,Alfa Laval Aalborg,118.00,2,15,S02,B,6
+BO-FS-6120,Flame scanner,Auxiliary boiler Aalborg OM,Alfa Laval Aalborg,1540.00,1,28,S01,A,1
+SG-HP-7101,Hydraulic pump seal kit,Steering gear Rolls-Royce SR642,Kongsberg Maritime,690.00,1,30,S01,A,2
+SG-SV-7110,Solenoid valve 24V DC,Steering gear Rolls-Royce SR642,Kongsberg Maritime,1180.00,1,35,S01,A,1
+OW-CF-8101,Coalescer filter element,Oily water separator RWO SKIT/S-DEB 2.5,RWO,540.00,2,25,S01,B,2
+OW-OM-8110,15 ppm oil content meter cell,Oily water separator RWO SKIT/S-DEB 2.5,RWO,2860.00,1,40,S01,A,0
+GN-AV-9101,Automatic voltage regulator,Generator Taiyo FE 547,Taiyo Electric,3150.00,1,38,S02,A,1
+GN-BR-9110,Brush holder assembly,Generator Taiyo FE 547,Taiyo Electric,275.00,2,22,S02,C,4
+NV-RD-9501,Radar magnetron,X-band radar JRC JMA-5300,JRC,1990.00,1,30,S02,A,1
+NV-EC-9510,Echo sounder transducer,Echo sounder JRC JFE-680,JRC,2750.00,1,42,S02,B,0
+SF-LB-9901,Lifeboat release hook overhaul kit,Lifeboat davit Fassmer SEL,Fassmer,3480.00,1,50,S01,A,0

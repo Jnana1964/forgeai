@@ -1,0 +1,107 @@
+{
+  "documents": [
+    {
+      "file": "procurement_policy.pdf",
+      "type": "pdf",
+      "pages": 1,
+      "characters": 1239,
+      "headings": [
+        "Oceanic Fleet Services: Spares Procurement",
+        "1. Purpose",
+        "2. Approval Limits",
+        "3. Critical Spares",
+        "4. Emergency Purchases",
+        "5. Supplier Choice"
+      ],
+      "opening": "Oceanic Fleet Services: Spares Procurement Policy (rev. 7) 1. Purpose This policy governs the purchase of machinery and navigation spares for vessels managed by Oceanic Fleet Services. All purchases are raised as purchase orders in ShipNet PO; amounts are in US dollars. 2. Approval Limits Orders up to USD 5,000 are approved by the vessel's Technica"
+    },
+    {
+      "file": "spares_catalogue.csv",
+      "type": "csv",
+      "pages": 1,
+      "characters": 3685,
+      "columns": [
+        "part_no",
+        "description",
+        "equipment",
+        "maker",
+        "unit_price_usd",
+        "min_order_qty",
+        "lead_time_days",
+        "supplier_id",
+        "criticality",
+        "hub_stock_singapore_snapshot"
+      ],
+      "row_count": 36,
+      "sample_rows": [
+        {
+          "part_no": "ME-FV-1102",
+          "description": "Fuel valve nozzle",
+          "equipment": "Main engine MAN B&W 6S50ME-C",
+          "maker": "MAN Energy Solutions",
+          "unit_price_usd": "1840.00",
+          "min_order_qty": "2",
+          "lead_time_days": "28",
+          "supplier_id": "S01",
+          "criticality": "A",
+          "hub_stock_singapore_snapshot": "4"
+        },
+        {
+          "part_no": "ME-FV-1103",
+          "description": "Fuel valve spindle guide",
+          "equipment": "Main engine MAN B&W 6S50ME-C",
+          "maker": "MAN Energy Solutions",
+          "unit_price_usd": "2310.00",
+          "min_order_qty": "1",
+          "lead_time_days": "35",
+          "supplier_id": "S01",
+          "criticality": "A",
+          "hub_stock_singapore_snapshot": "1"
+        },
+        {
+          "part_no": "ME-PR-2201",
+          "description": "Piston ring set (4 rings)",
+          "equipment": "Main engine MAN B&W 6S50ME-C",
+          "maker": "MAN Energy Solutions",
+          "unit_price_usd": "3950.00",
+          "min_order_qty": "1",
+          "lead_time_days": "42",
+          "supplier_id": "S01",
+          "criticality": "A",
+          "hub_stock_singapore_snapshot": "0"
+        }
+      ]
+    },
+    {
+      "file": "supplier_terms_S01_nordmarine.pdf",
+      "type": "pdf",
+      "pages": 1,
+      "characters": 1261,
+      "headings": [
+        "S01)",
+        "1. Supplier",
+        "2. Payment",
+        "3. Delivery",
+        "4. Warranty",
+        "5. Returns"
+      ],
+      "opening": "Supplier Terms: NordMarine Parts AS (supplier S01) 1. Supplier NordMarine Parts AS, Oslo, Norway, is supplier S01 in the catalogue. Orders are placed by email to orders@nordmarine.example quoting the ShipNet PO number. 2. Payment Payment terms are net 45 days from invoice date. A 2 percent early payment discount applies if the invoice is paid withi"
+    },
+    {
+      "file": "supplier_terms_S02_asiapac.pdf",
+      "type": "pdf",
+      "pages": 1,
+      "characters": 1000,
+      "headings": [
+        "1. Supplier",
+        "2. Payment",
+        "3. Delivery",
+        "4. Warranty",
+        "5. Returns"
+      ],
+      "opening": "Supplier Terms: AsiaPac Marine Supply Pte Ltd (supplier S02) 1. Supplier AsiaPac Marine Supply Pte Ltd, Singapore, is supplier S02 in the catalogue and operates the Singapore spares hub. 2. Payment Payment terms are net 30 days from invoice date. No early payment discount is offered. Quoted prices are valid for 90 days from the quotation date. 3. D"
+    }
+  ],
+  "skipped": [],
+  "total_documents": 4
+}

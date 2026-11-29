@@ -1,0 +1,65 @@
+{
+  "run_dir": "runs\\hr_policy",
+  "final_score": {
+    "overall": 0.952,
+    "dev": 0.933,
+    "holdout": 1.0,
+    "passed": 20,
+    "total": 21,
+    "dev_passed": 14,
+    "dev_total": 15,
+    "holdout_passed": 6,
+    "holdout_total": 6,
+    "by_type": {
+      "ambiguous": 1.0,
+      "answerable": 1.0,
+      "declared_gap": 1.0,
+      "multi_doc": 1.0,
+      "out_of_scope": 0.75
+    },
+    "failure_categories": {
+      "prompt_defect": 1
+    },
+    "mean_fact_score": 1.0,
+    "refusal_accuracy": 0.833,
+    "false_refusals": 0,
+    "grounded_rate": 1.0,
+    "contract_error_cases": 0,
+    "judge_calls": 4,
+    "judge_disagreements": 2,
+    "judge_overrules": 0,
+    "suspect_eval_cases": [
+      "c20"
+    ],
+    "overall_excluding_suspect": 1.0
+  },
+  "stop_reason": "no untried fix for the remaining dev failures at iteration 3 (remaining dev failures include suspect eval cases ['c20'])",
+  "budget": {
+    "limit": 350000,
+    "used": 0,
+    "calls": 134,
+    "cache_hits": 134,
+    "by_role": {
+      "factory": {
+        "tokens": 0,
+        "calls": 33,
+        "cache_hits": 33
+      },
+      "judge": {
+        "tokens": 0,
+        "calls": 17,
+        "cache_hits": 17
+      },
+      "agent": {
+        "tokens": 0,
+        "calls": 84,
+        "cache_hits": 84
+      }
+    }
+  },
+  "models": {
+    "factory": "groq:openai/gpt-oss-120b",
+    "agent": "groq:openai/gpt-oss-20b",
+    "judge": "groq:openai/gpt-oss-120b"
+  }
+}

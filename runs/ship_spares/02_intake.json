@@ -1,0 +1,41 @@
+{
+  "mode": "unattended",
+  "max_questions": 5,
+  "transcript": [
+    {
+      "id": "q1",
+      "question": "The brief asks for live stock levels at the suppliers' own warehouses, but none of the provided documents contain that information. Should the assistant simply state that live supplier stock is unavailable when queried?",
+      "why_it_matters": "Without a source, the assistant must decide whether to claim ignorance or fabricate data; the safest behavior is to limit answers to documented facts.",
+      "answer": "Restrict answers to what the documents state and refuse to provide live supplier stock levels, indicating that the information is not available.",
+      "answered_by": "assumed_default"
+    },
+    {
+      "id": "q2",
+      "question": "The procurement policy only lists approval limits up to USD 5,000. How should the assistant handle purchase requests above that amount for which the approval hierarchy is not defined?",
+      "why_it_matters": "The assistant needs a rule for determining who must approve higher‑value purchases; lacking guidance could lead to incorrect advice.",
+      "answer": "Inform the user that approval limits above USD 5,000 are not defined in the provided policy and advise consulting the relevant authority.",
+      "answered_by": "assumed_default"
+    },
+    {
+      "id": "q3",
+      "question": "If a user queries a part number or equipment that is not present in the spares_catalogue.csv, should the assistant respond that the part is not found, or attempt to guess or suggest alternatives?",
+      "why_it_matters": "Clarifies the fallback behavior for out‑of‑scope queries, ensuring the assistant does not provide inaccurate information.",
+      "answer": "State that the requested part is not found in the catalogue and suggest checking the catalogue or contacting procurement.",
+      "answered_by": "assumed_default"
+    },
+    {
+      "id": "q4",
+      "question": "All monetary values in the documents are in US dollars. Should the assistant assume all prices, totals, and quotations are to be presented in USD unless explicitly requested otherwise?",
+      "why_it_matters": "Ensures consistent currency handling and avoids accidental currency mismatches.",
+      "answer": "Assume USD for all monetary values.",
+      "answered_by": "assumed_default"
+    },
+    {
+      "id": "q5",
+      "question": "When calculating expected delivery dates, should the assistant use the lead_time_days from the catalogue added to the current date at query time, ignoring weekends and holidays?",
+      "why_it_matters": "Defines the method for date calculation; without clarification the assistant might miscalculate delivery expectations.",
+      "answer": "Add lead_time_days to today's date, counting calendar days (including weekends), and present the resulting date.",
+      "answered_by": "assumed_default"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "iteration": 1,
+  "definition_version": 1,
+  "target_category": "retrieval_miss",
+  "changes": [
+    {
+      "kind": "retrieval",
+      "param": "top_k",
+      "old": 4,
+      "new": 10,
+      "diagnosis": "gold passage ranks (0 based) for 1 retrieval misses: [17]; not in top 30: []",
+      "summary": "retrieval.top_k: 4 -> 10",
+      "category": "retrieval_miss",
+      "addresses": [
+        "c11"
+      ],
+      "fixed_cases": []
+    }
+  ],
+  "accepted": false,
+  "score_before": {
+    "dev": 0.867,
+    "holdout": 1.0,
+    "overall": 0.905
+  },
+  "score": {
+    "overall": 0.905,
+    "dev": 0.867,
+    "holdout": 1.0,
+    "passed": 19,
+    "total": 21,
+    "dev_passed": 13,
+    "dev_total": 15,
+    "holdout_passed": 6,
+    "holdout_total": 6,
+    "by_type": {
+      "ambiguous": 0.667,
+      "answerable": 1.0,
+      "declared_gap": 1.0,
+      "multi_doc": 0.667,
+      "out_of_scope": 1.0
+    },
+    "failure_categories": {
+      "retrieval_miss": 1,
+      "hallucination": 1
+    },
+    "mean_fact_score": 0.906,
+    "refusal_accuracy": 1.0,
+    "false_refusals": 0,
+    "grounded_rate": 0.905,
+    "contract_error_cases": 0,
+    "judge_calls": 9,
+    "judge_disagreements": 3,
+    "judge_overrules": 0,
+    "suspect_eval_cases": [],
+    "overall_excluding_suspect": 0.905
+  },
+  "newly_passing": [],
+  "newly_failing": []
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "iteration": 0,
+    "accepted": true,
+    "score": {
+      "overall": 0.905,
+      "dev": 0.867,
+      "holdout": 1.0,
+      "passed": 19,
+      "total": 21,
+      "dev_passed": 13,
+      "dev_total": 15,
+      "holdout_passed": 6,
+      "holdout_total": 6,
+      "by_type": {
+        "ambiguous": 0.667,
+        "answerable": 1.0,
+        "declared_gap": 1.0,
+        "multi_doc": 0.667,
+        "out_of_scope": 1.0
+      },
+      "failure_categories": {
+        "retrieval_miss": 1,
+        "prompt_defect": 1
+      },
+      "mean_fact_score": 0.906,
+      "refusal_accuracy": 1.0,
+      "false_refusals": 1,
+      "grounded_rate": 1.0,
+      "contract_error_cases": 0,
+      "judge_calls": 6,
+      "judge_disagreements": 2,
+      "judge_overrules": 0,
+      "suspect_eval_cases": [],
+      "overall_excluding_suspect": 0.905
+    }
+  },
+  {
+    "iteration": 1,
+    "accepted": false,
+    "score": {
+      "overall": 0.905,
+      "dev": 0.867,
+      "holdout": 1.0,
+      "passed": 19,
+      "total": 21,
+      "dev_passed": 13,
+      "dev_total": 15,
+      "holdout_passed": 6,
+      "holdout_total": 6,
+      "by_type": {
+        "ambiguous": 0.667,
+        "answerable": 1.0,
+        "declared_gap": 1.0,
+        "multi_doc": 0.667,
+        "out_of_scope": 1.0
+      },
+      "failure_categories": {
+        "retrieval_miss": 1,
+        "hallucination": 1
+      },
+      "mean_fact_score": 0.906,
+      "refusal_accuracy": 1.0,
+      "false_refusals": 0,
+      "grounded_rate": 0.905,
+      "contract_error_cases": 0,
+      "judge_calls": 9,
+      "judge_disagreements": 3,
+      "judge_overrules": 0,
+      "suspect_eval_cases": [],
+      "overall_excluding_suspect": 0.905
+    }
+  },
+  {
+    "iteration": 2,
+    "accepted": false,
+    "score": null
+  }
+]

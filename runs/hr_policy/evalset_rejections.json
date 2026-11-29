@@ -1,0 +1,59 @@
+[
+  {
+    "type": "answerable",
+    "chunk": "code_of_conduct_and_working_hours.pdf#p1c3",
+    "question": "What is the notice period required for confirmed employees according to the policy?",
+    "reason": "key facts not found in source passage: ['60 days for confirmed employees']"
+  },
+  {
+    "type": "answerable",
+    "chunk": "code_of_conduct_and_working_hours.pdf#p1c2",
+    "question": "What is the maximum value of gifts or hospitality I can accept from a supplier without needing to declare it?",
+    "reason": "key facts not found in source passage: ['INR 2,000 per occasion']"
+  },
+  {
+    "type": "multi_doc",
+    "chunks": [
+      "travel_and_expense_policy.pdf#p1c1",
+      "code_of_conduct_and_working_hours.pdf#p1c1"
+    ],
+    "question": "By when must a travel advance be requested for a trip, and are employees in grade M3 allowed to work from home?",
+    "reason": "facts not verified in both passages, or duplicate"
+  },
+  {
+    "type": "multi_doc",
+    "chunks": [
+      "travel_and_expense_policy.pdf#p1c2",
+      "code_of_conduct_and_working_hours.pdf#p1c3"
+    ],
+    "question": "What is the hotel limit per night for grade M4 and above in metro cities, and what is the notice period for employees in grade M4 and above?",
+    "reason": "facts not verified in both passages, or duplicate"
+  },
+  {
+    "type": "multi_doc",
+    "chunks": [
+      "leave_policy.pdf#p1c1",
+      "travel_and_expense_policy.pdf#p1c1"
+    ],
+    "question": "What is the annual leave entitlement for a permanent shore staff member and which travel class are employees in grades M1 to M3 allowed to use for a journey over 500 km?",
+    "reason": "facts not verified in both passages, or duplicate"
+  },
+  {
+    "type": "multi_doc",
+    "chunks": [
+      "code_of_conduct_and_working_hours.pdf#p1c3",
+      "travel_and_expense_policy.pdf#p1c3"
+    ],
+    "question": "What is the notice period for a confirmed employee and the daily allowance for domestic travel?",
+    "reason": "facts not verified in both passages, or duplicate"
+  },
+  {
+    "type": "multi_doc",
+    "chunks": [
+      "code_of_conduct_and_working_hours.pdf#p1c2",
+      "travel_and_expense_policy.pdf#p1c1"
+    ],
+    "question": "What is the maximum allowable gift value an employee can accept and what travel class should an M2 grade employee use for air travel over 500 km?",
+    "reason": "facts not verified in both passages, or duplicate"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "proposed": [
+    {
+      "name": "csv_lookup",
+      "justification": "Needed to find spare parts and retrieve unit price, lead time, and supplier info from spares_catalogue.csv",
+      "evidence_quote": "find spare parts in our catalogue by part number or equipment, quote unit prices and calculate order totals"
+    },
+    {
+      "name": "calculator",
+      "justification": "Required to compute order totals (quantity × unit price) and other arithmetic",
+      "evidence_quote": "calculate order totals for a given quantity"
+    },
+    {
+      "name": "current_date",
+      "justification": "Used to add lead_time_days to today's date to determine expected delivery date",
+      "evidence_quote": "tell them the expected delivery date counting from today using the lead time"
+    }
+  ],
+  "accepted": [
+    {
+      "name": "csv_lookup",
+      "justification": "Needed to find spare parts and retrieve unit price, lead time, and supplier info from spares_catalogue.csv",
+      "evidence": "find spare parts in our catalogue by part number or equipment, quote unit prices and calculate order totals",
+      "usage": "Use csv_lookup for questions about specific rows of the tables (part numbers, prices, lead times, quantities) when the passages do not already show the row you need."
+    },
+    {
+      "name": "calculator",
+      "justification": "Required to compute order totals (quantity × unit price) and other arithmetic",
+      "evidence": "calculate order totals for a given quantity",
+      "usage": "Use calculator for any arithmetic (totals, quantity times price, pro rata). Never do multi step arithmetic in your head."
+    },
+    {
+      "name": "current_date",
+      "justification": "Used to add lead_time_days to today's date to determine expected delivery date",
+      "evidence": "tell them the expected delivery date counting from today using the lead time",
+      "usage": "Use current_date when the answer depends on today's date (deadlines, delivery or due dates)."
+    }
+  ],
+  "rejected": [],
+  "warnings": []
+}

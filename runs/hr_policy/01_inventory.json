@@ -1,0 +1,50 @@
+{
+  "documents": [
+    {
+      "file": "code_of_conduct_and_working_hours.pdf",
+      "type": "pdf",
+      "pages": 1,
+      "characters": 1618,
+      "headings": [
+        "1. Working Hours",
+        "2. Conduct",
+        "3. Raising Concerns",
+        "4. Notice Period"
+      ],
+      "opening": "Meridian Shipmanagement: Working Hours and Code of Conduct (v4.1) 1. Working Hours Standard office hours are 09:30 to 18:00, Monday to Friday. Core hours, when all staff must be available, are 10:30 to 16:00. Employees in eligible roles may work from home up to 2 days per week after completing probation, with their manager's agreement. Fleet operat"
+    },
+    {
+      "file": "leave_policy.pdf",
+      "type": "pdf",
+      "pages": 2,
+      "characters": 2479,
+      "headings": [
+        "1. Applicability",
+        "2. Annual Leave",
+        "3. Sick Leave",
+        "4. Casual Leave",
+        "5. Parental Leave",
+        "6. Bereavement and Public Holidays",
+        "7. Contact"
+      ],
+      "opening": "Meridian Shipmanagement: Leave Policy for Shore Staff (v3.2, effective 1 April 2026) 1. Applicability This policy applies to all permanent shore based employees of Meridian Shipmanagement Pvt Ltd in the Mumbai and Chennai offices. Seafarers on articles are covered by their Collective Bargaining Agreement and not by this policy. 2. Annual Leave Ever"
+    },
+    {
+      "file": "travel_and_expense_policy.pdf",
+      "type": "pdf",
+      "pages": 2,
+      "characters": 2188,
+      "headings": [
+        "1. Booking and Approval",
+        "2. Mode of Travel",
+        "3. Hotel Limits per Night",
+        "4. Daily Allowance",
+        "5. Vessel Attendance",
+        "6. Submitting Claims"
+      ],
+      "opening": "Meridian Shipmanagement: Travel and Expense Policy (v2.0, effective 1 January 2026) 1. Booking and Approval All business travel must be pre approved by the reporting manager in Compass before tickets are booked through the company travel desk. International travel additionally requires approval from a Director and must be requested at least 21 days"
+    }
+  ],
+  "skipped": [],
+  "total_documents": 3
+}

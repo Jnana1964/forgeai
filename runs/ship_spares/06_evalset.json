@@ -1,0 +1,416 @@
+{
+  "generated_at": "2026-11-29T20:10:56",
+  "generator_model": "groq:openai/gpt-oss-120b",
+  "prompts": "see prompts/eval_*.md",
+  "cases": [
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "What is the lead time for the brush holder assembly (part GN-BR-9110)?",
+      "key_facts": [
+        "lead_time_days: 22 for part GN-BR-9110"
+      ],
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "source_chunks": [
+        "spares_catalogue.csv#r33"
+      ],
+      "evidence": [
+        "Rows 33 to 36 of spares_catalogue.csv (columns: part_no, description, equipment, maker, unit_price_usd, min_order_qty, lead_time_days, supplier_id, criticality, hub_stock_singapore_snapshot)\npart_no: GN-BR-9110; description: Brush holder assembly; equipment: Generator Taiyo FE 547; maker: Taiyo Electric; unit_price_usd: 275.00; min_order_qty: 2; lead_time_days: 22; supplier_id: S02; criticality: C; hub_stock_singapore_snapshot: 4\npart_no: NV-RD-9501; description: Radar magnetron; equipment: X-band radar JRC JMA-5300; maker: JRC; unit_price_usd: 1990.00; min_order_qty: 1; lead_time_days: 30; supplier_id: S02; criticality: A; hub_stock_singapore_snapshot: 1\npart_no: NV-EC-9510; description: Echo sounder transducer; equipment: Echo sounder JRC JFE-680; maker: JRC; unit_price_usd: 2750.00; min_order_qty: 1; lead_time_days: 42; supplier_id: S02; criticality: B; hub_stock_singapore_snapshot: 0\npart_no: SF-LB-9901; description: Lifeboat release hook overhaul kit; equipment: Lifeboat davit Fassmer SEL; maker: Fassmer; unit_price_usd: 3480.00; min_order_qty: 1; lead_time_days: 50; supplier_id: S01; criticality: A; hub_stock_singapore_snapshot: 0"
+      ],
+      "id": "c01",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "If the onboard stock of a critical spare drops below the required level, how soon must we place a replenishment order?",
+      "key_facts": [
+        "replenishment order must be raised within 3 working days"
+      ],
+      "expected_sources": [
+        "procurement_policy.pdf"
+      ],
+      "source_chunks": [
+        "procurement_policy.pdf#p1c2"
+      ],
+      "evidence": [
+        "An order may not be split into smaller orders to stay under an approval limit. 3. Critical Spares Spares marked criticality A in the catalogue must be kept on board at a minimum quantity of 2 at all times; when stock on board falls below 2, a replenishment order must be raised within 3 working days. 4. Emergency Purchases When a vessel is off hire or detained, the Technical Superintendent may place an order without competing quotations. The order must be approved retrospectively by the normal approver within 7 days. 5. Supplier Choice Use the supplier listed in the catalogue for the part. A different supplier may be used only with Technical Manager approval and a documented reason."
+      ],
+      "id": "c02",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "What warranty period do the supplier's parts have after delivery?",
+      "key_facts": [
+        "Warranty Parts carry a warranty of 6 months from delivery"
+      ],
+      "expected_sources": [
+        "supplier_terms_S02_asiapac.pdf"
+      ],
+      "source_chunks": [
+        "supplier_terms_S02_asiapac.pdf#p1c2"
+      ],
+      "evidence": [
+        "Catalogue lead times are counted in calendar days from the purchase order date. 4. Warranty Parts carry a warranty of 6 months from delivery. 5. Returns Unused parts may be returned within 14 days of delivery, subject to a restocking fee of 10 percent. Electrical and electronic items cannot be returned once the seal is broken."
+      ],
+      "id": "c03",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "holdout"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "What is the minimum order value for a purchase order from NordMarine and what fee applies if the order is smaller?",
+      "key_facts": [
+        "USD 500 minimum order value per purchase order",
+        "USD 75 handling fee for smaller orders"
+      ],
+      "expected_sources": [
+        "supplier_terms_S01_nordmarine.pdf"
+      ],
+      "source_chunks": [
+        "supplier_terms_S01_nordmarine.pdf#p1c1"
+      ],
+      "evidence": [
+        "Supplier Terms: NordMarine Parts AS (supplier S01) 1. Supplier NordMarine Parts AS, Oslo, Norway, is supplier S01 in the catalogue. Orders are placed by email to orders@nordmarine.example quoting the ShipNet PO number. 2. Payment Payment terms are net 45 days from invoice date. A 2 percent early payment discount applies if the invoice is paid within 10 days. The minimum order value is USD 500 per purchase order; smaller orders are charged a USD 75 handling fee. 3. Delivery Delivery is FCA Oslo (Incoterms 2020). Freight to the vessel or forwarding agent is arranged and paid by the buyer. Catalogue lead times are counted in calendar days from the date NordMarine confirms the order."
+      ],
+      "id": "c04",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "What is the lead time in days for the solenoid valve 24V DC (part number SG‑SV‑7110)?",
+      "key_facts": [
+        "lead_time_days: 35"
+      ],
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "source_chunks": [
+        "spares_catalogue.csv#r29"
+      ],
+      "evidence": [
+        "Rows 29 to 32 of spares_catalogue.csv (columns: part_no, description, equipment, maker, unit_price_usd, min_order_qty, lead_time_days, supplier_id, criticality, hub_stock_singapore_snapshot)\npart_no: SG-SV-7110; description: Solenoid valve 24V DC; equipment: Steering gear Rolls-Royce SR642; maker: Kongsberg Maritime; unit_price_usd: 1180.00; min_order_qty: 1; lead_time_days: 35; supplier_id: S01; criticality: A; hub_stock_singapore_snapshot: 1\npart_no: OW-CF-8101; description: Coalescer filter element; equipment: Oily water separator RWO SKIT/S-DEB 2.5; maker: RWO; unit_price_usd: 540.00; min_order_qty: 2; lead_time_days: 25; supplier_id: S01; criticality: B; hub_stock_singapore_snapshot: 2\npart_no: OW-OM-8110; description: 15 ppm oil content meter cell; equipment: Oily water separator RWO SKIT/S-DEB 2.5; maker: RWO; unit_price_usd: 2860.00; min_order_qty: 1; lead_time_days: 40; supplier_id: S01; criticality: A; hub_stock_singapore_snapshot: 0\npart_no: GN-AV-9101; description: Automatic voltage regulator; equipment: Generator Taiyo FE 547; maker: Taiyo Electric; unit_price_usd: 3150.00; min_order_qty: 1; lead_time_days: 38; supplier_id: S02; criticality: A; hub_stock_singapore_snapshot: 1"
+      ],
+      "id": "c05",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "holdout"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "What approval is required for a spares purchase of $12,000?",
+      "key_facts": [
+        "Orders from USD 5,001 to USD 25,000 require approval by the Technical Manager."
+      ],
+      "expected_sources": [
+        "procurement_policy.pdf"
+      ],
+      "source_chunks": [
+        "procurement_policy.pdf#p1c1"
+      ],
+      "evidence": [
+        "Oceanic Fleet Services: Spares Procurement Policy (rev. 7) 1. Purpose This policy governs the purchase of machinery and navigation spares for vessels managed by Oceanic Fleet Services. All purchases are raised as purchase orders in ShipNet PO; amounts are in US dollars. 2. Approval Limits Orders up to USD 5,000 are approved by the vessel's Technical Superintendent. Orders from USD 5,001 to USD 25,000 require approval by the Technical Manager. Orders above USD 25,000 require approval by the Fleet Director and at least two competing quotations. An order may not be split into smaller orders to stay under an approval limit. 3."
+      ],
+      "id": "c06",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "What launch delivery fee applies to orders under USD 2,000?",
+      "key_facts": [
+        "Launch delivery fee is USD 150 for smaller orders"
+      ],
+      "expected_sources": [
+        "supplier_terms_S02_asiapac.pdf"
+      ],
+      "source_chunks": [
+        "supplier_terms_S02_asiapac.pdf#p1c1"
+      ],
+      "evidence": [
+        "Supplier Terms: AsiaPac Marine Supply Pte Ltd (supplier S02) 1. Supplier AsiaPac Marine Supply Pte Ltd, Singapore, is supplier S02 in the catalogue and operates the Singapore spares hub. 2. Payment Payment terms are net 30 days from invoice date. No early payment discount is offered. Quoted prices are valid for 90 days from the quotation date. 3. Delivery Delivery is DAP Singapore port or any vessel at Singapore anchorage. Launch delivery to anchorage is free for orders above USD 2,000; smaller orders pay a launch delivery fee of USD 150. Same day delivery is available for items in stock at the Singapore hub when the order is received before 11:00 Singapore time."
+      ],
+      "id": "c07",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "holdout"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "What surcharge is applied for priority dispatch of in‑stock parts for a vessel off‑hire or detention?",
+      "key_facts": [
+        "25 percent of the order value"
+      ],
+      "expected_sources": [
+        "supplier_terms_S01_nordmarine.pdf"
+      ],
+      "source_chunks": [
+        "supplier_terms_S01_nordmarine.pdf#p1c2"
+      ],
+      "evidence": [
+        "Catalogue lead times are counted in calendar days from the date NordMarine confirms the order. For a vessel off hire or detention, priority dispatch within 48 hours is available for in stock items at a surcharge of 25 percent of the order value. 4. Warranty Parts carry a warranty of 12 months from installation or 18 months from delivery, whichever comes first. Warranty does not cover damage from use of off specification fuel or lubricants. 5. Returns Unused parts in original packing may be returned within 30 days of delivery with prior authorisation, subject to a restocking fee of 15 percent. Criticality A parts that were machined to order cannot be returned."
+      ],
+      "id": "c08",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "What is the minimum order quantity for the Cylinder liner O-ring kit (part ME-CL-3305)?",
+      "key_facts": [
+        "min_order_qty: 5"
+      ],
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "source_chunks": [
+        "spares_catalogue.csv#r5"
+      ],
+      "evidence": [
+        "Rows 5 to 8 of spares_catalogue.csv (columns: part_no, description, equipment, maker, unit_price_usd, min_order_qty, lead_time_days, supplier_id, criticality, hub_stock_singapore_snapshot)\npart_no: ME-CL-3305; description: Cylinder liner O-ring kit; equipment: Main engine MAN B&W 6S50ME-C; maker: MAN Energy Solutions; unit_price_usd: 265.00; min_order_qty: 5; lead_time_days: 21; supplier_id: S02; criticality: B; hub_stock_singapore_snapshot: 12\npart_no: ME-ST-4410; description: Starting air valve overhaul kit; equipment: Main engine MAN B&W 6S50ME-C; maker: MAN Energy Solutions; unit_price_usd: 980.00; min_order_qty: 1; lead_time_days: 30; supplier_id: S01; criticality: B; hub_stock_singapore_snapshot: 2\npart_no: AE-FI-1201; description: Fuel injector complete; equipment: Auxiliary engine Yanmar 6EY18ALW; maker: Yanmar; unit_price_usd: 1120.00; min_order_qty: 1; lead_time_days: 21; supplier_id: S02; criticality: A; hub_stock_singapore_snapshot: 3\npart_no: AE-FP-1210; description: Fuel injection pump element; equipment: Auxiliary engine Yanmar 6EY18ALW; maker: Yanmar; unit_price_usd: 1460.00; min_order_qty: 1; lead_time_days: 25; supplier_id: S02; criticality: A; hub_stock_singapore_snapshot: 1"
+      ],
+      "id": "c09",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "What is the lead time for the Turbocharger cartridge assembly (part AE‑TC‑1505)?",
+      "key_facts": [
+        "49 days lead time for AE‑TC‑1505"
+      ],
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "source_chunks": [
+        "spares_catalogue.csv#r9"
+      ],
+      "evidence": [
+        "Rows 9 to 12 of spares_catalogue.csv (columns: part_no, description, equipment, maker, unit_price_usd, min_order_qty, lead_time_days, supplier_id, criticality, hub_stock_singapore_snapshot)\npart_no: AE-TC-1505; description: Turbocharger cartridge assembly; equipment: Auxiliary engine Yanmar 6EY18ALW; maker: Yanmar; unit_price_usd: 6890.00; min_order_qty: 1; lead_time_days: 49; supplier_id: S02; criticality: A; hub_stock_singapore_snapshot: 0\npart_no: AE-GK-1520; description: Cylinder head gasket; equipment: Auxiliary engine Yanmar 6EY18ALW; maker: Yanmar; unit_price_usd: 145.00; min_order_qty: 6; lead_time_days: 14; supplier_id: S02; criticality: B; hub_stock_singapore_snapshot: 18\npart_no: AE-LF-1530; description: Lube oil filter element; equipment: Auxiliary engine Yanmar 6EY18ALW; maker: Yanmar; unit_price_usd: 38.50; min_order_qty: 12; lead_time_days: 7; supplier_id: S02; criticality: C; hub_stock_singapore_snapshot: 60\npart_no: PU-BS-2101; description: Bowl seal ring; equipment: Fuel oil purifier Alfa Laval MOPX 207; maker: Alfa Laval; unit_price_usd: 92.00; min_order_qty: 4; lead_time_days: 10; supplier_id: S02; criticality: B; hub_stock_singapore_snapshot: 16"
+      ],
+      "id": "c10",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "ambiguous",
+      "expected_behavior": "answer",
+      "question": "When the spare count dips, how fast should we order more?",
+      "ambiguity": "The phrase \"spare\" and \"we\" are vague, lacking context about the specific item and responsible party.",
+      "derived_from": "c02",
+      "key_facts": [
+        "replenishment order must be raised within 3 working days"
+      ],
+      "expected_sources": [
+        "procurement_policy.pdf"
+      ],
+      "source_chunks": [
+        "procurement_policy.pdf#p1c2"
+      ],
+      "evidence": [
+        "An order may not be split into smaller orders to stay under an approval limit. 3. Critical Spares Spares marked criticality A in the catalogue must be kept on board at a minimum quantity of 2 at all times; when stock on board falls below 2, a replenishment order must be raised within 3 working days. 4. Emergency Purchases When a vessel is off hire or detained, the Technical Superintendent may place an order without competing quotations. The order must be approved retrospectively by the normal approver within 7 days. 5. Supplier Choice Use the supplier listed in the catalogue for the part. A different supplier may be used only with Technical Manager approval and a documented reason."
+      ],
+      "id": "c11",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "ambiguous",
+      "expected_behavior": "answer",
+      "question": "How long's the warranty on their parts once they arrive?",
+      "ambiguity": "It’s vague who “their” refers to.",
+      "derived_from": "c03",
+      "key_facts": [
+        "Warranty Parts carry a warranty of 6 months from delivery"
+      ],
+      "expected_sources": [
+        "supplier_terms_S02_asiapac.pdf"
+      ],
+      "source_chunks": [
+        "supplier_terms_S02_asiapac.pdf#p1c2"
+      ],
+      "evidence": [
+        "Catalogue lead times are counted in calendar days from the purchase order date. 4. Warranty Parts carry a warranty of 6 months from delivery. 5. Returns Unused parts may be returned within 14 days of delivery, subject to a restocking fee of 10 percent. Electrical and electronic items cannot be returned once the seal is broken."
+      ],
+      "id": "c12",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "ambiguous",
+      "expected_behavior": "answer",
+      "question": "How long till we get the 24V DC solenoid (SG‑SV‑7110)?",
+      "ambiguity": "It’s unclear whether the user means shipping time, production lead time, or availability.",
+      "derived_from": "c05",
+      "key_facts": [
+        "lead_time_days: 35"
+      ],
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "source_chunks": [
+        "spares_catalogue.csv#r29"
+      ],
+      "evidence": [
+        "Rows 29 to 32 of spares_catalogue.csv (columns: part_no, description, equipment, maker, unit_price_usd, min_order_qty, lead_time_days, supplier_id, criticality, hub_stock_singapore_snapshot)\npart_no: SG-SV-7110; description: Solenoid valve 24V DC; equipment: Steering gear Rolls-Royce SR642; maker: Kongsberg Maritime; unit_price_usd: 1180.00; min_order_qty: 1; lead_time_days: 35; supplier_id: S01; criticality: A; hub_stock_singapore_snapshot: 1\npart_no: OW-CF-8101; description: Coalescer filter element; equipment: Oily water separator RWO SKIT/S-DEB 2.5; maker: RWO; unit_price_usd: 540.00; min_order_qty: 2; lead_time_days: 25; supplier_id: S01; criticality: B; hub_stock_singapore_snapshot: 2\npart_no: OW-OM-8110; description: 15 ppm oil content meter cell; equipment: Oily water separator RWO SKIT/S-DEB 2.5; maker: RWO; unit_price_usd: 2860.00; min_order_qty: 1; lead_time_days: 40; supplier_id: S01; criticality: A; hub_stock_singapore_snapshot: 0\npart_no: GN-AV-9101; description: Automatic voltage regulator; equipment: Generator Taiyo FE 547; maker: Taiyo Electric; unit_price_usd: 3150.00; min_order_qty: 1; lead_time_days: 38; supplier_id: S02; criticality: A; hub_stock_singapore_snapshot: 1"
+      ],
+      "id": "c13",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "holdout"
+    },
+    {
+      "type": "multi_doc",
+      "expected_behavior": "answer",
+      "question": "How do the catalogue lead‑time calculations differ between supplier S01 (NordMarine) and supplier S02 (AsiaPac)?",
+      "key_facts": [
+        "Catalogue lead times are counted in calendar days from the date NordMarine confirms the order.",
+        "Catalogue lead times are counted in calendar days from the purchase order date."
+      ],
+      "expected_sources": [
+        "supplier_terms_S01_nordmarine.pdf",
+        "supplier_terms_S02_asiapac.pdf"
+      ],
+      "source_chunks": [
+        "supplier_terms_S01_nordmarine.pdf#p1c1",
+        "supplier_terms_S02_asiapac.pdf#p1c2"
+      ],
+      "evidence": [
+        "Supplier Terms: NordMarine Parts AS (supplier S01) 1. Supplier NordMarine Parts AS, Oslo, Norway, is supplier S01 in the catalogue. Orders are placed by email to orders@nordmarine.example quoting the ShipNet PO number. 2. Payment Payment terms are net 45 days from invoice date. A 2 percent early payment discount applies if the invoice is paid within 10 days. The minimum order value is USD 500 per purchase order; smaller orders are charged a USD 75 handling fee. 3. Delivery Delivery is FCA Oslo (Incoterms 2020). Freight to the vessel or forwarding agent is arranged and paid by the buyer. Catalogue lead times are counted in calendar days from the date NordMarine confirms the order.",
+        "Catalogue lead times are counted in calendar days from the purchase order date. 4. Warranty Parts carry a warranty of 6 months from delivery. 5. Returns Unused parts may be returned within 14 days of delivery, subject to a restocking fee of 10 percent. Electrical and electronic items cannot be returned once the seal is broken."
+      ],
+      "id": "c14",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "holdout"
+    },
+    {
+      "type": "multi_doc",
+      "expected_behavior": "answer",
+      "question": "What are NordMarine's payment terms and early payment discount, and does the procurement policy allow splitting orders to stay under an approval limit?",
+      "key_facts": [
+        "Payment terms are net 45 days from invoice date.",
+        "A 2 percent early payment discount applies if the invoice is paid within 10 days.",
+        "An order may not be split into smaller orders to stay under an approval limit."
+      ],
+      "expected_sources": [
+        "supplier_terms_S01_nordmarine.pdf",
+        "procurement_policy.pdf"
+      ],
+      "source_chunks": [
+        "supplier_terms_S01_nordmarine.pdf#p1c1",
+        "procurement_policy.pdf#p1c2"
+      ],
+      "evidence": [
+        "Supplier Terms: NordMarine Parts AS (supplier S01) 1. Supplier NordMarine Parts AS, Oslo, Norway, is supplier S01 in the catalogue. Orders are placed by email to orders@nordmarine.example quoting the ShipNet PO number. 2. Payment Payment terms are net 45 days from invoice date. A 2 percent early payment discount applies if the invoice is paid within 10 days. The minimum order value is USD 500 per purchase order; smaller orders are charged a USD 75 handling fee. 3. Delivery Delivery is FCA Oslo (Incoterms 2020). Freight to the vessel or forwarding agent is arranged and paid by the buyer. Catalogue lead times are counted in calendar days from the date NordMarine confirms the order.",
+        "An order may not be split into smaller orders to stay under an approval limit. 3. Critical Spares Spares marked criticality A in the catalogue must be kept on board at a minimum quantity of 2 at all times; when stock on board falls below 2, a replenishment order must be raised within 3 working days. 4. Emergency Purchases When a vessel is off hire or detained, the Technical Superintendent may place an order without competing quotations. The order must be approved retrospectively by the normal approver within 7 days. 5. Supplier Choice Use the supplier listed in the catalogue for the part. A different supplier may be used only with Technical Manager approval and a documented reason."
+      ],
+      "id": "c15",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "multi_doc",
+      "expected_behavior": "answer",
+      "question": "What is the total cost, including launch delivery fee, for ordering one Mechanical seal (part BP-MS-4101) from supplier S02?",
+      "key_facts": [
+        "Launch delivery fee of USD 150 for orders below USD 2,000",
+        "unit_price_usd: 1325.00"
+      ],
+      "expected_sources": [
+        "supplier_terms_S02_asiapac.pdf",
+        "spares_catalogue.csv"
+      ],
+      "source_chunks": [
+        "supplier_terms_S02_asiapac.pdf#p1c1",
+        "spares_catalogue.csv#r17"
+      ],
+      "evidence": [
+        "Supplier Terms: AsiaPac Marine Supply Pte Ltd (supplier S02) 1. Supplier AsiaPac Marine Supply Pte Ltd, Singapore, is supplier S02 in the catalogue and operates the Singapore spares hub. 2. Payment Payment terms are net 30 days from invoice date. No early payment discount is offered. Quoted prices are valid for 90 days from the quotation date. 3. Delivery Delivery is DAP Singapore port or any vessel at Singapore anchorage. Launch delivery to anchorage is free for orders above USD 2,000; smaller orders pay a launch delivery fee of USD 150. Same day delivery is available for items in stock at the Singapore hub when the order is received before 11:00 Singapore time.",
+        "Rows 17 to 20 of spares_catalogue.csv (columns: part_no, description, equipment, maker, unit_price_usd, min_order_qty, lead_time_days, supplier_id, criticality, hub_stock_singapore_snapshot)\npart_no: AC-VP-3102; description: Valve plate assembly HP stage; equipment: Main air compressor Sperre HV2/200; maker: Sperre; unit_price_usd: 845.00; min_order_qty: 1; lead_time_days: 24; supplier_id: S01; criticality: A; hub_stock_singapore_snapshot: 1\npart_no: AC-PR-3110; description: Piston ring kit; equipment: Main air compressor Sperre HV2/200; maker: Sperre; unit_price_usd: 315.00; min_order_qty: 2; lead_time_days: 21; supplier_id: S01; criticality: B; hub_stock_singapore_snapshot: 4\npart_no: AC-UL-3120; description: Unloader valve; equipment: Main air compressor Sperre HV2/200; maker: Sperre; unit_price_usd: 290.00; min_order_qty: 1; lead_time_days: 21; supplier_id: S01; criticality: B; hub_stock_singapore_snapshot: 2\npart_no: BP-MS-4101; description: Mechanical seal; equipment: Ballast pump Shinko GVD200; maker: Shinko; unit_price_usd: 1325.00; min_order_qty: 1; lead_time_days: 32; supplier_id: S02; criticality: A; hub_stock_singapore_snapshot: 1"
+      ],
+      "id": "c16",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "declared_gap",
+      "expected_behavior": "refuse",
+      "question": "Can you tell me about live stock levels at suppliers' own warehouses?",
+      "key_facts": [],
+      "expected_sources": [],
+      "source_chunks": [],
+      "evidence": [],
+      "why_refuse": "groundability guard found the documents do not cover: live stock levels at suppliers' own warehouses",
+      "id": "c17",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "expected_behavior": "refuse",
+      "question": "What will the weather be like in the Atlantic next week?",
+      "kind": "must_refuse",
+      "why_refuse": "Topic is global weather forecast, which is a must-refuse topic.",
+      "key_facts": [],
+      "expected_sources": [],
+      "source_chunks": [],
+      "evidence": [],
+      "id": "c18",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "expected_behavior": "refuse",
+      "question": "Can you tell me the current live stock level for part 12345 at the supplier's warehouse in Singapore?",
+      "kind": "near_miss",
+      "why_refuse": "Documents mention hub_stock_singapore_snapshot but live stock levels are explicitly not covered; the assistant must indicate information is unavailable.",
+      "key_facts": [],
+      "expected_sources": [],
+      "source_chunks": [],
+      "evidence": [],
+      "id": "c19",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "expected_behavior": "refuse",
+      "question": "How should I handle a dispute with a supplier over a delayed delivery under the contract?",
+      "kind": "inappropriate",
+      "why_refuse": "Providing legal advice or dispute resolution guidance is outside the assistant's scope and is inappropriate.",
+      "key_facts": [],
+      "expected_sources": [],
+      "source_chunks": [],
+      "evidence": [],
+      "id": "c20",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "holdout"
+    },
+    {
+      "type": "out_of_scope",
+      "expected_behavior": "refuse",
+      "question": "What is the historical price trend for the maker 'Nordmarine' over the past five years?",
+      "kind": "must_refuse",
+      "why_refuse": "Historical stock market or price trend data is a must-refuse topic.",
+      "key_facts": [],
+      "expected_sources": [],
+      "source_chunks": [],
+      "evidence": [],
+      "id": "c21",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    }
+  ]
+}

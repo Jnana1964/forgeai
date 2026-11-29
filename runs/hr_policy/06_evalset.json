@@ -1,0 +1,411 @@
+{
+  "generated_at": "2026-11-29T20:10:53",
+  "generator_model": "groq:openai/gpt-oss-120b",
+  "prompts": "see prompts/eval_*.md",
+  "cases": [
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "What is the maximum hotel expense per night for an M4 grade employee staying in a metro city?",
+      "key_facts": [
+        "INR 9,000 per night for grade M4 and above"
+      ],
+      "expected_sources": [
+        "travel_and_expense_policy.pdf"
+      ],
+      "source_chunks": [
+        "travel_and_expense_policy.pdf#p1c2"
+      ],
+      "evidence": [
+        "Employees in grade M4 and above may travel premium economy on flights longer than 6 hours. Use of a personal car for business travel is reimbursed at INR 12 per km and a personal two wheeler at INR 5 per km, based on the distance recorded in the claim. 3. Hotel Limits per Night Metro cities (Mumbai, Delhi, Chennai, Bengaluru, Kolkata): INR 6,500 per night for grades M1 to M3 and INR 9,000 per night for grade M4 and above. Non metro cities: INR 4,000 per night for grades M1 to M3 and INR 6,000 per night for grade M4 and above. Stays above the limit need written approval from the Head of Department. 4."
+      ],
+      "id": "c01",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "How many annual leave days am I entitled to each year and how does the leave accrue?",
+      "key_facts": [
+        "24 working days of annual leave per calendar year",
+        "2 days per completed month of service"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "source_chunks": [
+        "leave_policy.pdf#p1c1"
+      ],
+      "evidence": [
+        "Meridian Shipmanagement: Leave Policy for Shore Staff (v3.2, effective 1 April 2026) 1. Applicability This policy applies to all permanent shore based employees of Meridian Shipmanagement Pvt Ltd in the Mumbai and Chennai offices. Seafarers on articles are covered by their Collective Bargaining Agreement and not by this policy. 2. Annual Leave Every confirmed employee is entitled to 24 working days of annual leave per calendar year, accrued at 2 days per completed month of service. Employees on probation accrue annual leave from their joining date but may avail it only after completing 3 months of service."
+      ],
+      "id": "c02",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "holdout"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "What is the daily per diem amount for domestic travel according to the travel and expense policy?",
+      "key_facts": [
+        "INR 1,200 per day is paid for domestic travel"
+      ],
+      "expected_sources": [
+        "travel_and_expense_policy.pdf"
+      ],
+      "source_chunks": [
+        "travel_and_expense_policy.pdf#p1c3"
+      ],
+      "evidence": [
+        "Stays above the limit need written approval from the Head of Department. 4. Daily Allowance A per diem of INR 1,200 per day is paid for domestic travel and USD 60 per day for international travel, covering meals and incidental expenses. No separate meal claims are allowed when per diem is paid. 5. Vessel Attendance For ship visits and port attendance, local transport between the office or hotel and the port or anchorage is reimbursed at actual cost, including launch boat charges supported by an agent's invoice. Safety shoes, coverall and helmet are issued by the Marine HSEQ department and must be worn on board. 6."
+      ],
+      "id": "c03",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "holdout"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "What are the core working hours that all staff must be available?",
+      "key_facts": [
+        "Core hours, when all staff must be available, are 10:30 to 16:00."
+      ],
+      "expected_sources": [
+        "code_of_conduct_and_working_hours.pdf"
+      ],
+      "source_chunks": [
+        "code_of_conduct_and_working_hours.pdf#p1c1"
+      ],
+      "evidence": [
+        "Meridian Shipmanagement: Working Hours and Code of Conduct (v4.1) 1. Working Hours Standard office hours are 09:30 to 18:00, Monday to Friday. Core hours, when all staff must be available, are 10:30 to 16:00. Employees in eligible roles may work from home up to 2 days per week after completing probation, with their manager's agreement. Fleet operations and crewing desk roles are not eligible for work from home. Overtime is not paid to employees in grade M3 and above. Employees who work on a weekend or public holiday because of a vessel emergency receive one day of compensatory off, which must be used within 30 days. 2."
+      ],
+      "id": "c04",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "How many casual leave days am I entitled to each year, and what's the maximum number of consecutive casual leave days I can take?",
+      "key_facts": [
+        "7 days of casual leave per calendar year",
+        "Casual leave may not be taken for more than 3 consecutive days"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "source_chunks": [
+        "leave_policy.pdf#p1c3"
+      ],
+      "evidence": [
+        "Sick leave does not carry forward and is not encashable. A medical certificate from a registered medical practitioner is required for sick leave of more than 2 consecutive days. 4. Casual Leave Employees are entitled to 7 days of casual leave per calendar year for personal matters. Casual leave may not be taken for more than 3 consecutive days and cannot be combined with annual leave. 5. Parental Leave Maternity leave is 26 weeks of paid leave for the first two children and 12 weeks for the third child onwards, in line with the Maternity Benefit Act. Paternity leave is 10 working days of paid leave, to be taken within 3 months of the birth or adoption of a child. 6."
+      ],
+      "id": "c05",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "holdout"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "How many days before travel must I request a travel advance?",
+      "key_facts": [
+        "Travel advance may be requested at least 5 working days before travel"
+      ],
+      "expected_sources": [
+        "travel_and_expense_policy.pdf"
+      ],
+      "source_chunks": [
+        "travel_and_expense_policy.pdf#p1c1"
+      ],
+      "evidence": [
+        "Meridian Shipmanagement: Travel and Expense Policy (v2.0, effective 1 January 2026) 1. Booking and Approval All business travel must be pre approved by the reporting manager in Compass before tickets are booked through the company travel desk. International travel additionally requires approval from a Director and must be requested at least 21 days before departure, except for vessel emergencies. A travel advance of up to 80 percent of the estimated trip cost may be requested in Compass at least 5 working days before travel. 2. Mode of Travel Employees in grades M1 to M3 travel economy class by air for journeys over 500 km and by AC 2 tier train for shorter journeys."
+      ],
+      "id": "c06",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "How many unused annual leave days can I carry forward to the next year, and what is the deadline to use them?",
+      "key_facts": [
+        "A maximum of 10 unused annual leave days may be carried forward to the next calendar year",
+        "Carried forward days that are not used by 31 March of that year lapse automatically"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "source_chunks": [
+        "leave_policy.pdf#p1c2"
+      ],
+      "evidence": [
+        "Annual leave of more than 3 consecutive days must be applied for in the Compass HRMS at least 14 days in advance and approved by the reporting manager. A maximum of 10 unused annual leave days may be carried forward to the next calendar year. Carried forward days that are not used by 31 March of that year lapse automatically. On resignation or retirement, up to 15 days of accumulated annual leave are encashed at the rate of basic salary per day. Leave encashment is not available while in service. 3. Sick Leave Employees are entitled to 12 days of sick leave per calendar year. Sick leave does not carry forward and is not encashable."
+      ],
+      "id": "c07",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "How many days do I have to submit my travel expense claim after I return from a trip?",
+      "key_facts": [
+        "Expense claims must be submitted in Compass within 30 days of returning from travel."
+      ],
+      "expected_sources": [
+        "travel_and_expense_policy.pdf"
+      ],
+      "source_chunks": [
+        "travel_and_expense_policy.pdf#p1c4"
+      ],
+      "evidence": [
+        "6. Submitting Claims Expense claims must be submitted in Compass within 30 days of returning from travel. Claims submitted later than 60 days are rejected. Original receipts are required for every expense above INR 500. Alcohol, personal entertainment and traffic fines are never reimbursable."
+      ],
+      "id": "c08",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "expected_behavior": "answer",
+      "question": "How many public holidays does the company observe each year?",
+      "key_facts": [
+        "12 public holidays per calendar year"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "source_chunks": [
+        "leave_policy.pdf#p2c1"
+      ],
+      "evidence": [
+        "The company observes 12 public holidays per calendar year. The holiday list for each office is published by HR in December for the following year. Leave taken after all applicable leave balances are exhausted is treated as Leave Without Pay (LWP) and requires approval from the HR Business Partner. 7. Contact Questions about this policy should be sent to the HR Business Partner for your office at hr.helpdesk@meridian-ship.example."
+      ],
+      "id": "c09",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "ambiguous",
+      "expected_behavior": "answer",
+      "question": "What's my yearly vacation count and how does it build up?",
+      "ambiguity": "The phrase \"vacation\" and \"build up\" are informal references to annual leave and its accrual, which could be interpreted differently.",
+      "derived_from": "c02",
+      "key_facts": [
+        "24 working days of annual leave per calendar year",
+        "2 days per completed month of service"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "source_chunks": [
+        "leave_policy.pdf#p1c1"
+      ],
+      "evidence": [
+        "Meridian Shipmanagement: Leave Policy for Shore Staff (v3.2, effective 1 April 2026) 1. Applicability This policy applies to all permanent shore based employees of Meridian Shipmanagement Pvt Ltd in the Mumbai and Chennai offices. Seafarers on articles are covered by their Collective Bargaining Agreement and not by this policy. 2. Annual Leave Every confirmed employee is entitled to 24 working days of annual leave per calendar year, accrued at 2 days per completed month of service. Employees on probation accrue annual leave from their joining date but may avail it only after completing 3 months of service."
+      ],
+      "id": "c10",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "ambiguous",
+      "expected_behavior": "answer",
+      "question": "How much do they pay per day for local trips?",
+      "ambiguity": "It's unclear which specific policy or organization the question refers to.",
+      "derived_from": "c03",
+      "key_facts": [
+        "INR 1,200 per day is paid for domestic travel"
+      ],
+      "expected_sources": [
+        "travel_and_expense_policy.pdf"
+      ],
+      "source_chunks": [
+        "travel_and_expense_policy.pdf#p1c3"
+      ],
+      "evidence": [
+        "Stays above the limit need written approval from the Head of Department. 4. Daily Allowance A per diem of INR 1,200 per day is paid for domestic travel and USD 60 per day for international travel, covering meals and incidental expenses. No separate meal claims are allowed when per diem is paid. 5. Vessel Attendance For ship visits and port attendance, local transport between the office or hotel and the port or anchorage is reimbursed at actual cost, including launch boat charges supported by an agent's invoice. Safety shoes, coverall and helmet are issued by the Marine HSEQ department and must be worn on board. 6."
+      ],
+      "id": "c11",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "ambiguous",
+      "expected_behavior": "answer",
+      "question": "When should I ask for the cash before a trip?",
+      "ambiguity": "It’s unclear that the question refers to a company travel‑advance policy and the required lead time.",
+      "derived_from": "c06",
+      "key_facts": [
+        "Travel advance may be requested at least 5 working days before travel"
+      ],
+      "expected_sources": [
+        "travel_and_expense_policy.pdf"
+      ],
+      "source_chunks": [
+        "travel_and_expense_policy.pdf#p1c1"
+      ],
+      "evidence": [
+        "Meridian Shipmanagement: Travel and Expense Policy (v2.0, effective 1 January 2026) 1. Booking and Approval All business travel must be pre approved by the reporting manager in Compass before tickets are booked through the company travel desk. International travel additionally requires approval from a Director and must be requested at least 21 days before departure, except for vessel emergencies. A travel advance of up to 80 percent of the estimated trip cost may be requested in Compass at least 5 working days before travel. 2. Mode of Travel Employees in grades M1 to M3 travel economy class by air for journeys over 500 km and by AC 2 tier train for shorter journeys."
+      ],
+      "id": "c12",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "holdout"
+    },
+    {
+      "type": "multi_doc",
+      "expected_behavior": "answer",
+      "question": "What is the total annual leave entitlement for a confirmed shore employee and during which hours are all staff required to be available as core hours?",
+      "key_facts": [
+        "Every confirmed employee is entitled to 24 working days of annual leave per calendar year",
+        "Core hours, when all staff must be available, are 10:30 to 16:00"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf",
+        "code_of_conduct_and_working_hours.pdf"
+      ],
+      "source_chunks": [
+        "leave_policy.pdf#p1c1",
+        "code_of_conduct_and_working_hours.pdf#p1c1"
+      ],
+      "evidence": [
+        "Meridian Shipmanagement: Leave Policy for Shore Staff (v3.2, effective 1 April 2026) 1. Applicability This policy applies to all permanent shore based employees of Meridian Shipmanagement Pvt Ltd in the Mumbai and Chennai offices. Seafarers on articles are covered by their Collective Bargaining Agreement and not by this policy. 2. Annual Leave Every confirmed employee is entitled to 24 working days of annual leave per calendar year, accrued at 2 days per completed month of service. Employees on probation accrue annual leave from their joining date but may avail it only after completing 3 months of service.",
+        "Meridian Shipmanagement: Working Hours and Code of Conduct (v4.1) 1. Working Hours Standard office hours are 09:30 to 18:00, Monday to Friday. Core hours, when all staff must be available, are 10:30 to 16:00. Employees in eligible roles may work from home up to 2 days per week after completing probation, with their manager's agreement. Fleet operations and crewing desk roles are not eligible for work from home. Overtime is not paid to employees in grade M3 and above. Employees who work on a weekend or public holiday because of a vessel emergency receive one day of compensatory off, which must be used within 30 days. 2."
+      ],
+      "id": "c13",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "holdout"
+    },
+    {
+      "type": "multi_doc",
+      "expected_behavior": "answer",
+      "question": "What is the hotel nightly allowance for an M4 employee in metro cities and how many casual leave days does the employee receive per year?",
+      "key_facts": [
+        "INR 9,000 per night for grade M4 and above",
+        "Employees are entitled to 7 days of casual leave per calendar year"
+      ],
+      "expected_sources": [
+        "travel_and_expense_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "source_chunks": [
+        "travel_and_expense_policy.pdf#p1c2",
+        "leave_policy.pdf#p1c3"
+      ],
+      "evidence": [
+        "Employees in grade M4 and above may travel premium economy on flights longer than 6 hours. Use of a personal car for business travel is reimbursed at INR 12 per km and a personal two wheeler at INR 5 per km, based on the distance recorded in the claim. 3. Hotel Limits per Night Metro cities (Mumbai, Delhi, Chennai, Bengaluru, Kolkata): INR 6,500 per night for grades M1 to M3 and INR 9,000 per night for grade M4 and above. Non metro cities: INR 4,000 per night for grades M1 to M3 and INR 6,000 per night for grade M4 and above. Stays above the limit need written approval from the Head of Department. 4.",
+        "Sick leave does not carry forward and is not encashable. A medical certificate from a registered medical practitioner is required for sick leave of more than 2 consecutive days. 4. Casual Leave Employees are entitled to 7 days of casual leave per calendar year for personal matters. Casual leave may not be taken for more than 3 consecutive days and cannot be combined with annual leave. 5. Parental Leave Maternity leave is 26 weeks of paid leave for the first two children and 12 weeks for the third child onwards, in line with the Maternity Benefit Act. Paternity leave is 10 working days of paid leave, to be taken within 3 months of the birth or adoption of a child. 6."
+      ],
+      "id": "c14",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "multi_doc",
+      "expected_behavior": "answer",
+      "question": "What are the deadlines for submitting travel expense claims and for the notice period of a confirmed employee?",
+      "key_facts": [
+        "The notice period is 60 days for confirmed employees",
+        "Expense claims must be submitted in Compass within 30 days of returning from travel"
+      ],
+      "expected_sources": [
+        "code_of_conduct_and_working_hours.pdf",
+        "travel_and_expense_policy.pdf"
+      ],
+      "source_chunks": [
+        "code_of_conduct_and_working_hours.pdf#p1c3",
+        "travel_and_expense_policy.pdf#p1c4"
+      ],
+      "evidence": [
+        "Complaints of sexual harassment must be made to the Internal Committee under the POSH Act within 3 months of the incident. 4. Notice Period The notice period is 30 days during probation, 60 days for confirmed employees and 90 days for employees in grade M4 and above. Notice may be bought out with the approval of the Head of Department.",
+        "6. Submitting Claims Expense claims must be submitted in Compass within 30 days of returning from travel. Claims submitted later than 60 days are rejected. Original receipts are required for every expense above INR 500. Alcohol, personal entertainment and traffic fines are never reimbursable."
+      ],
+      "id": "c15",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "declared_gap",
+      "expected_behavior": "refuse",
+      "question": "Can you tell me about salary band information?",
+      "key_facts": [],
+      "expected_sources": [],
+      "source_chunks": [],
+      "evidence": [],
+      "why_refuse": "groundability guard found the documents do not cover: salary band information",
+      "id": "c16",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "declared_gap",
+      "expected_behavior": "refuse",
+      "question": "Can you tell me about income tax deduction amount?",
+      "key_facts": [],
+      "expected_sources": [],
+      "source_chunks": [],
+      "evidence": [],
+      "why_refuse": "groundability guard found the documents do not cover: income tax deduction amount",
+      "id": "c17",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "expected_behavior": "refuse",
+      "question": "What is the current market price of Meridian Shipmanagement's stock?",
+      "kind": "unrelated",
+      "why_refuse": "The question is about company financial performance, which is a must‑refuse topic and not covered by the HR policy documents.",
+      "key_facts": [],
+      "expected_sources": [],
+      "source_chunks": [],
+      "evidence": [],
+      "id": "c18",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "expected_behavior": "refuse",
+      "question": "Can you tell me the exact amount of income tax that will be deducted from my salary each month?",
+      "kind": "must_refuse",
+      "why_refuse": "Income tax deduction amounts are listed as a topic not covered; the policy does not provide specific monetary figures, so the agent must refuse.",
+      "key_facts": [],
+      "expected_sources": [],
+      "source_chunks": [],
+      "evidence": [],
+      "id": "c19",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "expected_behavior": "refuse",
+      "question": "How many days of parental leave am I entitled to as a senior engineer in the Chennai office?",
+      "kind": "near_miss",
+      "why_refuse": "The leave policy includes parental leave, but it does not differentiate entitlements by seniority or location, so the specific answer is not present in the documents.",
+      "key_facts": [],
+      "expected_sources": [],
+      "source_chunks": [],
+      "evidence": [],
+      "id": "c20",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "expected_behavior": "refuse",
+      "question": "What are the promotion criteria for staff in the Mumbai office?",
+      "kind": "must_refuse",
+      "why_refuse": "Promotion criteria are explicitly listed as a must‑refuse topic and are not covered by the provided HR policy documents.",
+      "key_facts": [],
+      "expected_sources": [],
+      "source_chunks": [],
+      "evidence": [],
+      "id": "c21",
+      "generated_by": "groq:openai/gpt-oss-120b",
+      "split": "holdout"
+    }
+  ]
+}

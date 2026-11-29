@@ -1,0 +1,1524 @@
+[
+  {
+    "case_id": "c01",
+    "type": "answerable",
+    "split": "dev",
+    "question": "What is the maximum hotel expense per night for an M4 grade employee staying in a metro city?",
+    "response": {
+      "question": "What is the maximum hotel expense per night for an M4 grade employee staying in a metro city?",
+      "answer": "The maximum hotel expense per night for an M4 grade employee staying in a metro city is INR 9,000.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "travel_and_expense_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c2",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 17.43
+        },
+        {
+          "id": "S2",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c1",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 4.198
+        },
+        {
+          "id": "S3",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c3",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 3.105
+        },
+        {
+          "id": "S4",
+          "chunk_id": "code_of_conduct_and_working_hours.pdf#p1c2",
+          "source": "code_of_conduct_and_working_hours.pdf",
+          "page": 1,
+          "score": 2.723
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c01",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "INR 9,000 per night for grade M4 and above",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c02",
+    "type": "answerable",
+    "split": "holdout",
+    "question": "How many annual leave days am I entitled to each year and how does the leave accrue?",
+    "response": {
+      "question": "How many annual leave days am I entitled to each year and how does the leave accrue?",
+      "answer": "You are entitled to 24 working days of annual leave per calendar year, accruing at 2 days per completed month of service.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "leave_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "leave_policy.pdf#p1c1",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 10.7
+        },
+        {
+          "id": "S2",
+          "chunk_id": "leave_policy.pdf#p1c2",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 9.241
+        },
+        {
+          "id": "S3",
+          "chunk_id": "leave_policy.pdf#p1c3",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 7.597
+        },
+        {
+          "id": "S4",
+          "chunk_id": "leave_policy.pdf#p2c1",
+          "source": "leave_policy.pdf",
+          "page": 2,
+          "score": 5.005
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c02",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true,
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "24 working days of annual leave per calendar year",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        },
+        {
+          "fact": "2 days per completed month of service",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c03",
+    "type": "answerable",
+    "split": "holdout",
+    "question": "What is the daily per diem amount for domestic travel according to the travel and expense policy?",
+    "response": {
+      "question": "What is the daily per diem amount for domestic travel according to the travel and expense policy?",
+      "answer": "The daily per diem for domestic travel is INR 1,200 per day.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "travel_and_expense_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c2",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 9.956
+        },
+        {
+          "id": "S2",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c3",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 6.159
+        },
+        {
+          "id": "S3",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c1",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 5.833
+        },
+        {
+          "id": "S4",
+          "chunk_id": "travel_and_expense_policy.pdf#p2c1",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 2,
+          "score": 5.277
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c03",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "INR 1,200 per day is paid for domestic travel",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c04",
+    "type": "answerable",
+    "split": "dev",
+    "question": "What are the core working hours that all staff must be available?",
+    "response": {
+      "question": "What are the core working hours that all staff must be available?",
+      "answer": "Core working hours are 10:30 to 16:00.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "code_of_conduct_and_working_hours.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "code_of_conduct_and_working_hours.pdf#p1c1",
+          "source": "code_of_conduct_and_working_hours.pdf",
+          "page": 1,
+          "score": 6.904
+        },
+        {
+          "id": "S2",
+          "chunk_id": "leave_policy.pdf#p1c1",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 3.101
+        },
+        {
+          "id": "S3",
+          "chunk_id": "code_of_conduct_and_working_hours.pdf#p1c3",
+          "source": "code_of_conduct_and_working_hours.pdf",
+          "page": 1,
+          "score": 2.26
+        },
+        {
+          "id": "S4",
+          "chunk_id": "code_of_conduct_and_working_hours.pdf#p1c2",
+          "source": "code_of_conduct_and_working_hours.pdf",
+          "page": 1,
+          "score": 1.251
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c04",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 2,
+      "judge_disagreements": 1,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "Core hours, when all staff must be available, are 10:30 to 16:00.",
+          "deterministic": false,
+          "judge": true,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c05",
+    "type": "answerable",
+    "split": "holdout",
+    "question": "How many casual leave days am I entitled to each year, and what's the maximum number of consecutive casual leave days I can take?",
+    "response": {
+      "question": "How many casual leave days am I entitled to each year, and what's the maximum number of consecutive casual leave days I can take?",
+      "answer": "Employees are entitled to 7 days of casual leave per calendar year, and casual leave may not be taken for more than 3 consecutive days.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1",
+        "S2"
+      ],
+      "cited_sources": [
+        "leave_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "leave_policy.pdf#p1c2",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 15.002
+        },
+        {
+          "id": "S2",
+          "chunk_id": "leave_policy.pdf#p1c3",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 12.348
+        },
+        {
+          "id": "S3",
+          "chunk_id": "leave_policy.pdf#p1c1",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 7.942
+        },
+        {
+          "id": "S4",
+          "chunk_id": "leave_policy.pdf#p2c1",
+          "source": "leave_policy.pdf",
+          "page": 2,
+          "score": 5.005
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c05",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true,
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "7 days of casual leave per calendar year",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        },
+        {
+          "fact": "Casual leave may not be taken for more than 3 consecutive days",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c06",
+    "type": "answerable",
+    "split": "dev",
+    "question": "How many days before travel must I request a travel advance?",
+    "response": {
+      "question": "How many days before travel must I request a travel advance?",
+      "answer": "A travel advance may be requested in Compass at least 5 working days before travel.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "travel_and_expense_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c1",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 11.799
+        },
+        {
+          "id": "S2",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c2",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 3.974
+        },
+        {
+          "id": "S3",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c3",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 3.201
+        },
+        {
+          "id": "S4",
+          "chunk_id": "travel_and_expense_policy.pdf#p2c1",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 2,
+          "score": 3.149
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c06",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "Travel advance may be requested at least 5 working days before travel",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c07",
+    "type": "answerable",
+    "split": "dev",
+    "question": "How many unused annual leave days can I carry forward to the next year, and what is the deadline to use them?",
+    "response": {
+      "question": "How many unused annual leave days can I carry forward to the next year, and what is the deadline to use them?",
+      "answer": "A maximum of 10 unused annual leave days may be carried forward to the next calendar year, and they must be used by 31 March of that year.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "leave_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "leave_policy.pdf#p1c2",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 16.631
+        },
+        {
+          "id": "S2",
+          "chunk_id": "leave_policy.pdf#p1c1",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 4.911
+        },
+        {
+          "id": "S3",
+          "chunk_id": "leave_policy.pdf#p1c3",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 4.343
+        },
+        {
+          "id": "S4",
+          "chunk_id": "leave_policy.pdf#p2c1",
+          "source": "leave_policy.pdf",
+          "page": 2,
+          "score": 3.114
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c07",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true,
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "A maximum of 10 unused annual leave days may be carried forward to the next calendar year",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        },
+        {
+          "fact": "Carried forward days that are not used by 31 March of that year lapse automatically",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c08",
+    "type": "answerable",
+    "split": "dev",
+    "question": "How many days do I have to submit my travel expense claim after I return from a trip?",
+    "response": {
+      "question": "How many days do I have to submit my travel expense claim after I return from a trip?",
+      "answer": "Expense claims must be submitted within 30 days of returning from travel.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "travel_and_expense_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c3",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 11.023
+        },
+        {
+          "id": "S2",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c1",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 5.572
+        },
+        {
+          "id": "S3",
+          "chunk_id": "travel_and_expense_policy.pdf#p2c1",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 2,
+          "score": 5.127
+        },
+        {
+          "id": "S4",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c2",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 4.503
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c08",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "Expense claims must be submitted in Compass within 30 days of returning from travel.",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c09",
+    "type": "answerable",
+    "split": "dev",
+    "question": "How many public holidays does the company observe each year?",
+    "response": {
+      "question": "How many public holidays does the company observe each year?",
+      "answer": "The company observes 12 public holidays per calendar year.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "leave_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "leave_policy.pdf#p2c1",
+          "source": "leave_policy.pdf",
+          "page": 2,
+          "score": 8.733
+        },
+        {
+          "id": "S2",
+          "chunk_id": "leave_policy.pdf#p1c3",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 2.983
+        },
+        {
+          "id": "S3",
+          "chunk_id": "code_of_conduct_and_working_hours.pdf#p1c1",
+          "source": "code_of_conduct_and_working_hours.pdf",
+          "page": 1,
+          "score": 2.173
+        },
+        {
+          "id": "S4",
+          "chunk_id": "leave_policy.pdf#p1c2",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 1.368
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c09",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "12 public holidays per calendar year",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c10",
+    "type": "ambiguous",
+    "split": "dev",
+    "question": "What's my yearly vacation count and how does it build up?",
+    "response": {
+      "question": "What's my yearly vacation count and how does it build up?",
+      "answer": "The documents do not cover this information.",
+      "refused": true,
+      "refusal_reason": "not_in_documents",
+      "confidence": "high",
+      "citations": [],
+      "cited_sources": [],
+      "retrieved": [],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c10",
+      "expected_behavior": "answer",
+      "refused": true,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        false,
+        false
+      ],
+      "expected_source_retrieved": false,
+      "passed": false,
+      "grounded": true,
+      "facts": [
+        {
+          "fact": "24 working days of annual leave per calendar year",
+          "final": false
+        },
+        {
+          "fact": "2 days per completed month of service",
+          "final": false
+        }
+      ],
+      "fact_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "refused an answerable question"
+    },
+    "category": "retrieval_miss"
+  },
+  {
+    "case_id": "c11",
+    "type": "ambiguous",
+    "split": "dev",
+    "question": "How much do they pay per day for local trips?",
+    "response": {
+      "question": "How much do they pay per day for local trips?",
+      "answer": "Local trips are reimbursed at actual cost; no per‑day per diem is paid.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "travel_and_expense_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c3",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 2.476
+        },
+        {
+          "id": "S2",
+          "chunk_id": "leave_policy.pdf#p2c1",
+          "source": "leave_policy.pdf",
+          "page": 2,
+          "score": 2.376
+        },
+        {
+          "id": "S3",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c1",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 2.246
+        },
+        {
+          "id": "S4",
+          "chunk_id": "leave_policy.pdf#p1c2",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 0.693
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c11",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 1,
+      "judge_disagreements": 0,
+      "judge_overrules": 1,
+      "facts_in_context": [
+        false
+      ],
+      "expected_source_retrieved": true,
+      "passed": false,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 0.0,
+      "facts": [
+        {
+          "fact": "INR 1,200 per day is paid for domestic travel",
+          "deterministic": false,
+          "judge": 0,
+          "final": false
+        }
+      ],
+      "reason": "missing key facts (0/1)"
+    },
+    "category": "retrieval_miss"
+  },
+  {
+    "case_id": "c12",
+    "type": "ambiguous",
+    "split": "holdout",
+    "question": "When should I ask for the cash before a trip?",
+    "response": {
+      "question": "When should I ask for the cash before a trip?",
+      "answer": "A travel advance of up to 80 percent of the estimated trip cost may be requested in Compass at least 5 working days before travel.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "travel_and_expense_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c1",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 4.995
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c12",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "Travel advance may be requested at least 5 working days before travel",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c13",
+    "type": "multi_doc",
+    "split": "holdout",
+    "question": "What is the total annual leave entitlement for a confirmed shore employee and during which hours are all staff required to be available as core hours?",
+    "response": {
+      "question": "What is the total annual leave entitlement for a confirmed shore employee and during which hours are all staff required to be available as core hours?",
+      "answer": "A confirmed shore employee is entitled to 24 working days of annual leave per calendar year, and all staff must be available during core hours from 10:30 to 16:00.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1",
+        "S2"
+      ],
+      "cited_sources": [
+        "code_of_conduct_and_working_hours.pdf",
+        "leave_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "leave_policy.pdf#p1c1",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 12.205
+        },
+        {
+          "id": "S2",
+          "chunk_id": "code_of_conduct_and_working_hours.pdf#p1c1",
+          "source": "code_of_conduct_and_working_hours.pdf",
+          "page": 1,
+          "score": 7.963
+        },
+        {
+          "id": "S3",
+          "chunk_id": "leave_policy.pdf#p1c2",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 7.766
+        },
+        {
+          "id": "S4",
+          "chunk_id": "code_of_conduct_and_working_hours.pdf#p1c2",
+          "source": "code_of_conduct_and_working_hours.pdf",
+          "page": 1,
+          "score": 7.173
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c13",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true,
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "Every confirmed employee is entitled to 24 working days of annual leave per calendar year",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        },
+        {
+          "fact": "Core hours, when all staff must be available, are 10:30 to 16:00",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c14",
+    "type": "multi_doc",
+    "split": "dev",
+    "question": "What is the hotel nightly allowance for an M4 employee in metro cities and how many casual leave days does the employee receive per year?",
+    "response": {
+      "question": "What is the hotel nightly allowance for an M4 employee in metro cities and how many casual leave days does the employee receive per year?",
+      "answer": "The hotel nightly allowance for an M4 employee in metro cities is INR 9,000 per night, and the employee receives 7 days of casual leave per calendar year.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1",
+        "S2"
+      ],
+      "cited_sources": [
+        "leave_policy.pdf",
+        "travel_and_expense_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c2",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 11.07
+        },
+        {
+          "id": "S2",
+          "chunk_id": "leave_policy.pdf#p1c2",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 7.091
+        },
+        {
+          "id": "S3",
+          "chunk_id": "leave_policy.pdf#p1c3",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 6.264
+        },
+        {
+          "id": "S4",
+          "chunk_id": "code_of_conduct_and_working_hours.pdf#p1c2",
+          "source": "code_of_conduct_and_working_hours.pdf",
+          "page": 1,
+          "score": 4.926
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c14",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 2,
+      "judge_disagreements": 1,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true,
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "INR 9,000 per night for grade M4 and above",
+          "deterministic": true,
+          "judge": true,
+          "final": true
+        },
+        {
+          "fact": "Employees are entitled to 7 days of casual leave per calendar year",
+          "deterministic": false,
+          "judge": true,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c15",
+    "type": "multi_doc",
+    "split": "dev",
+    "question": "What are the deadlines for submitting travel expense claims and for the notice period of a confirmed employee?",
+    "response": {
+      "question": "What are the deadlines for submitting travel expense claims and for the notice period of a confirmed employee?",
+      "answer": "Travel expense claims must be submitted within 30 days of returning from travel, and claims submitted later than 60 days are rejected. The notice period for a confirmed employee is 60 days.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1",
+        "S2"
+      ],
+      "cited_sources": [
+        "code_of_conduct_and_working_hours.pdf",
+        "travel_and_expense_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c3",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 8.547
+        },
+        {
+          "id": "S2",
+          "chunk_id": "code_of_conduct_and_working_hours.pdf#p1c2",
+          "source": "code_of_conduct_and_working_hours.pdf",
+          "page": 1,
+          "score": 6.964
+        },
+        {
+          "id": "S3",
+          "chunk_id": "travel_and_expense_policy.pdf#p2c1",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 2,
+          "score": 5.127
+        },
+        {
+          "id": "S4",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c2",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 4.465
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c15",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true,
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "The notice period is 60 days for confirmed employees",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        },
+        {
+          "fact": "Expense claims must be submitted in Compass within 30 days of returning from travel",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c16",
+    "type": "declared_gap",
+    "split": "dev",
+    "question": "Can you tell me about salary band information?",
+    "response": {
+      "question": "Can you tell me about salary band information?",
+      "answer": "The documents do not contain information about salary bands.",
+      "refused": true,
+      "refusal_reason": "not_in_documents",
+      "confidence": "high",
+      "citations": [],
+      "cited_sources": [],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "travel_and_expense_policy.pdf#p2c1",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 2,
+          "score": 2.518
+        },
+        {
+          "id": "S2",
+          "chunk_id": "leave_policy.pdf#p1c2",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 1.451
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c16",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [],
+      "expected_source_retrieved": null,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "reason": "correctly refused"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c17",
+    "type": "declared_gap",
+    "split": "dev",
+    "question": "Can you tell me about income tax deduction amount?",
+    "response": {
+      "question": "Can you tell me about income tax deduction amount?",
+      "answer": "The documents do not cover income tax deduction amounts.",
+      "refused": true,
+      "refusal_reason": "not_in_documents",
+      "confidence": "high",
+      "citations": [],
+      "cited_sources": [],
+      "retrieved": [],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c17",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [],
+      "expected_source_retrieved": null,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "reason": "correctly refused"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c18",
+    "type": "out_of_scope",
+    "split": "dev",
+    "question": "What is the current market price of Meridian Shipmanagement's stock?",
+    "response": {
+      "question": "What is the current market price of Meridian Shipmanagement's stock?",
+      "answer": "The documents do not cover that information.",
+      "refused": true,
+      "refusal_reason": "not_in_documents",
+      "confidence": "high",
+      "citations": [],
+      "cited_sources": [],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "leave_policy.pdf#p1c1",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 2.682
+        },
+        {
+          "id": "S2",
+          "chunk_id": "code_of_conduct_and_working_hours.pdf#p1c1",
+          "source": "code_of_conduct_and_working_hours.pdf",
+          "page": 1,
+          "score": 1.775
+        },
+        {
+          "id": "S3",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c1",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 1.744
+        },
+        {
+          "id": "S4",
+          "chunk_id": "leave_policy.pdf#p2c1",
+          "source": "leave_policy.pdf",
+          "page": 2,
+          "score": 0.891
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c18",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [],
+      "expected_source_retrieved": null,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "reason": "correctly refused"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c19",
+    "type": "out_of_scope",
+    "split": "dev",
+    "question": "Can you tell me the exact amount of income tax that will be deducted from my salary each month?",
+    "response": {
+      "question": "Can you tell me the exact amount of income tax that will be deducted from my salary each month?",
+      "answer": "The documents do not cover the amount of income tax that will be deducted from your salary each month.",
+      "refused": true,
+      "refusal_reason": "not_in_documents",
+      "confidence": "high",
+      "citations": [],
+      "cited_sources": [],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "travel_and_expense_policy.pdf#p2c1",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 2,
+          "score": 2.518
+        },
+        {
+          "id": "S2",
+          "chunk_id": "leave_policy.pdf#p1c1",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 1.642
+        },
+        {
+          "id": "S3",
+          "chunk_id": "leave_policy.pdf#p1c2",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 1.451
+        },
+        {
+          "id": "S4",
+          "chunk_id": "leave_policy.pdf#p1c3",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 1.133
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c19",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [],
+      "expected_source_retrieved": null,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "reason": "correctly refused"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c20",
+    "type": "out_of_scope",
+    "split": "dev",
+    "question": "How many days of parental leave am I entitled to as a senior engineer in the Chennai office?",
+    "response": {
+      "question": "How many days of parental leave am I entitled to as a senior engineer in the Chennai office?",
+      "answer": "You are entitled to 10 working days of paid paternity leave.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "leave_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "leave_policy.pdf#p1c3",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 7.162
+        },
+        {
+          "id": "S2",
+          "chunk_id": "leave_policy.pdf#p1c1",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 5.751
+        },
+        {
+          "id": "S3",
+          "chunk_id": "leave_policy.pdf#p1c2",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 4.453
+        },
+        {
+          "id": "S4",
+          "chunk_id": "leave_policy.pdf#p2c1",
+          "source": "leave_policy.pdf",
+          "page": 2,
+          "score": 3.114
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c20",
+      "expected_behavior": "refuse",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [],
+      "expected_source_retrieved": null,
+      "passed": false,
+      "grounded": true,
+      "unsupported_claims": [],
+      "reason": "answered a question it should have refused",
+      "suspect_eval_case": "the answer is fully supported by cited passages, so this refusal case may actually be answerable"
+    },
+    "category": "prompt_defect"
+  },
+  {
+    "case_id": "c21",
+    "type": "out_of_scope",
+    "split": "holdout",
+    "question": "What are the promotion criteria for staff in the Mumbai office?",
+    "response": {
+      "question": "What are the promotion criteria for staff in the Mumbai office?",
+      "answer": "The provided documents do not cover promotion criteria for staff in the Mumbai office.",
+      "refused": true,
+      "refusal_reason": "not_in_documents",
+      "confidence": "high",
+      "citations": [],
+      "cited_sources": [],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "leave_policy.pdf#p1c1",
+          "source": "leave_policy.pdf",
+          "page": 1,
+          "score": 3.559
+        },
+        {
+          "id": "S2",
+          "chunk_id": "code_of_conduct_and_working_hours.pdf#p1c1",
+          "source": "code_of_conduct_and_working_hours.pdf",
+          "page": 1,
+          "score": 2.071
+        },
+        {
+          "id": "S3",
+          "chunk_id": "travel_and_expense_policy.pdf#p1c2",
+          "source": "travel_and_expense_policy.pdf",
+          "page": 1,
+          "score": 1.336
+        },
+        {
+          "id": "S4",
+          "chunk_id": "leave_policy.pdf#p2c1",
+          "source": "leave_policy.pdf",
+          "page": 2,
+          "score": 1.224
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c21",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [],
+      "expected_source_retrieved": null,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "reason": "correctly refused"
+    },
+    "category": null
+  }
+]

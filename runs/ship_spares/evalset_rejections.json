@@ -1,0 +1,65 @@
+[
+  {
+    "type": "multi_doc",
+    "chunks": [
+      "supplier_terms_S02_asiapac.pdf#p1c2",
+      "supplier_terms_S01_nordmarine.pdf#p1c2"
+    ],
+    "question": "What are the warranty periods, return windows, and restocking fees for unused parts from the two suppliers?",
+    "reason": "facts not verified in both passages, or duplicate"
+  },
+  {
+    "type": "multi_doc",
+    "chunks": [
+      "supplier_terms_S01_nordmarine.pdf#p1c1",
+      "supplier_terms_S02_asiapac.pdf#p1c1"
+    ],
+    "question": "What early payment discount does NordMarine offer and what launch delivery fee applies for orders below the free‑delivery threshold at AsiaPac?",
+    "reason": "facts not verified in both passages, or duplicate"
+  },
+  {
+    "type": "multi_doc",
+    "chunks": [
+      "spares_catalogue.csv#r5",
+      "supplier_terms_S02_asiapac.pdf#p1c1"
+    ],
+    "question": "If I order the minimum quantity of the Cylinder liner O-ring kit (part ME-CL-3305), what is the total cost including any launch delivery fee?",
+    "reason": "facts not verified in both passages, or duplicate"
+  },
+  {
+    "type": "multi_doc",
+    "chunks": [
+      "supplier_terms_S02_asiapac.pdf#p1c1",
+      "spares_catalogue.csv#r21"
+    ],
+    "question": "What is the total amount payable for one Impeller bronze (part BP-IM-4105) including delivery charges?",
+    "reason": "facts not verified in both passages, or duplicate"
+  },
+  {
+    "type": "multi_doc",
+    "chunks": [
+      "supplier_terms_S02_asiapac.pdf#p1c1",
+      "spares_catalogue.csv#r25"
+    ],
+    "question": "What is the total cost, including delivery fee, for ordering the minimum quantity of the Burner nozzle (part BO-BN-6101) from supplier S02?",
+    "reason": "facts not verified in both passages, or duplicate"
+  },
+  {
+    "type": "multi_doc",
+    "chunks": [
+      "supplier_terms_S02_asiapac.pdf#p1c1",
+      "procurement_policy.pdf#p1c2"
+    ],
+    "question": "A critical spare part priced at $1,800 needs to be delivered urgently to a vessel anchored in Singapore; what delivery fee applies and what are the replenishment and approval requirements?",
+    "reason": "facts not verified in both passages, or duplicate"
+  },
+  {
+    "type": "multi_doc",
+    "chunks": [
+      "supplier_terms_S02_asiapac.pdf#p1c1",
+      "spares_catalogue.csv#r13"
+    ],
+    "question": "What is the total cost, including launch delivery fee, for ordering one PU‑MS‑2105 part from supplier S02 if the order total is below USD 2,000?",
+    "reason": "facts not verified in both passages, or duplicate"
+  }
+]

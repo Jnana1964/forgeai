@@ -1,0 +1,119 @@
+{
+  "topics": [
+    {
+      "topic": "spare parts lookup by part number or equipment",
+      "retrieved": [
+        "supplier_terms_S01_nordmarine.pdf#p1c1",
+        "spares_catalogue.csv#r36",
+        "spares_catalogue.csv#r6",
+        "spares_catalogue.csv#r16"
+      ],
+      "keyword_coverage": 0.6,
+      "model_verdict": "supported",
+      "evidence_quote": "part_no: SF-LB-9901; description: Lifeboat release hook overhaul kit; equipment: Lifeboat davit Fassmer SEL; maker: Fassmer; unit_price_usd: 3480.00; min_order_qty: 1; lead_time_days: 50; supplier_id: S01; criticality: A; hub_stock_singapore_snapshot: 0",
+      "evidence_source": "spares_catalogue.csv",
+      "evidence_verified": true,
+      "missing": "",
+      "final": "supported",
+      "reason": "verified evidence quote"
+    },
+    {
+      "topic": "unit price quotation and order total calculation",
+      "retrieved": [
+        "supplier_terms_S02_asiapac.pdf#p1c1",
+        "procurement_policy.pdf#p1c2",
+        "spares_catalogue.csv#r6",
+        "spares_catalogue.csv#r16"
+      ],
+      "keyword_coverage": 0.5,
+      "model_verdict": "partial",
+      "evidence_quote": "unit_price_usd: 980.00; min_order_qty: 1; lead_time_days: 30; supplier_id: S01; criticality: B; hub_stock_singapore_snapshot: 2",
+      "evidence_source": "spares_catalogue.csv",
+      "evidence_verified": true,
+      "missing": "The documents provide unit prices and minimum order quantities but do not describe how to compute the overall order total (e.g., multiplying unit price by ordered quantity, adding taxes, fees, or applying any discounts).",
+      "final": "partial",
+      "reason": "The documents provide unit prices and minimum order quantities but do not describe how to compute the overall order total (e.g., multiplying unit price by ordered quantity, adding taxes, fees, or applying any discounts)."
+    },
+    {
+      "topic": "expected delivery date based on lead time",
+      "retrieved": [
+        "supplier_terms_S02_asiapac.pdf#p1c1",
+        "supplier_terms_S02_asiapac.pdf#p1c2",
+        "supplier_terms_S01_nordmarine.pdf#p1c1",
+        "supplier_terms_S01_nordmarine.pdf#p1c2"
+      ],
+      "keyword_coverage": 0.67,
+      "model_verdict": "supported",
+      "evidence_quote": "Catalogue lead times are counted in calendar days from the purchase order date.",
+      "evidence_source": "supplier_terms_S02_asiapac.pdf",
+      "evidence_verified": true,
+      "missing": "",
+      "final": "supported",
+      "reason": "verified evidence quote"
+    },
+    {
+      "topic": "supplier payment, warranty and return terms",
+      "retrieved": [
+        "supplier_terms_S02_asiapac.pdf#p1c2",
+        "supplier_terms_S01_nordmarine.pdf#p1c2",
+        "supplier_terms_S01_nordmarine.pdf#p1c1",
+        "supplier_terms_S02_asiapac.pdf#p1c1"
+      ],
+      "keyword_coverage": 0.6,
+      "model_verdict": "supported",
+      "evidence_quote": "Warranty Parts carry a warranty of 6 months from delivery. 5. Returns Unused parts may be returned within 14 days of delivery, subject to a restocking fee of 10 percent.",
+      "evidence_source": "supplier_terms_S02_asiapac.pdf",
+      "evidence_verified": true,
+      "missing": "",
+      "final": "supported",
+      "reason": "verified evidence quote"
+    },
+    {
+      "topic": "purchase approval authority for a given value",
+      "retrieved": [
+        "procurement_policy.pdf#p1c1",
+        "procurement_policy.pdf#p1c2",
+        "supplier_terms_S01_nordmarine.pdf#p1c1",
+        "supplier_terms_S01_nordmarine.pdf#p1c2"
+      ],
+      "keyword_coverage": 0.4,
+      "model_verdict": "supported",
+      "evidence_quote": "Orders up to USD 5,000 are approved by the vessel's Technical Superintendent. Orders from USD 5,001 to USD 25,000 require approval by the Technical Manager. Orders above USD 25,000 require approval by the Fleet Director and at least two competing quotations.",
+      "evidence_source": "procurement_policy.pdf",
+      "evidence_verified": true,
+      "missing": "",
+      "final": "supported",
+      "reason": "verified evidence quote"
+    },
+    {
+      "topic": "live stock levels at suppliers' own warehouses",
+      "retrieved": [
+        "spares_catalogue.csv#r6",
+        "spares_catalogue.csv#r16",
+        "spares_catalogue.csv#r31",
+        "spares_catalogue.csv#r21"
+      ],
+      "keyword_coverage": 0.4,
+      "model_verdict": "unsupported",
+      "evidence_quote": "",
+      "evidence_source": null,
+      "evidence_verified": false,
+      "missing": "live stock levels at suppliers' own warehouses",
+      "final": "unsupported",
+      "reason": "live stock levels at suppliers' own warehouses"
+    }
+  ],
+  "supported": [
+    "spare parts lookup by part number or equipment",
+    "expected delivery date based on lead time",
+    "supplier payment, warranty and return terms",
+    "purchase approval authority for a given value"
+  ],
+  "partial": [
+    "unit price quotation and order total calculation"
+  ],
+  "ungroundable": [
+    "live stock levels at suppliers' own warehouses"
+  ],
+  "status": "ok"
+}

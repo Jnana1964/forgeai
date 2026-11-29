@@ -1,0 +1,2391 @@
+[
+  {
+    "case_id": "c01",
+    "type": "answerable",
+    "split": "dev",
+    "question": "What is the lead time for the brush holder assembly (part GN-BR-9110)?",
+    "response": {
+      "question": "What is the lead time for the brush holder assembly (part GN-BR-9110)?",
+      "answer": "The lead time for the brush holder assembly (part GN-BR-9110) is 22 days.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "spares_catalogue.csv"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "spares_catalogue.csv#r31",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 14.92
+        },
+        {
+          "id": "S2",
+          "chunk_id": "spares_catalogue.csv#r16",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 2.895
+        },
+        {
+          "id": "S3",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 2.241
+        },
+        {
+          "id": "S4",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.645
+        },
+        {
+          "id": "S5",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.641
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.641
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.638
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r28",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.636
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r22",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.634
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r1",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.631
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c01",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "lead_time_days: 22 for part GN-BR-9110",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c02",
+    "type": "answerable",
+    "split": "dev",
+    "question": "If the onboard stock of a critical spare drops below the required level, how soon must we place a replenishment order?",
+    "response": {
+      "question": "If the onboard stock of a critical spare drops below the required level, how soon must we place a replenishment order?",
+      "answer": "A replenishment order must be raised within 3 working days when stock on board falls below 2.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1",
+        "S2"
+      ],
+      "cited_sources": [
+        "procurement_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "procurement_policy.pdf#p1c2",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 6.491
+        },
+        {
+          "id": "S2",
+          "chunk_id": "procurement_policy.pdf#p1c1",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 5.075
+        },
+        {
+          "id": "S3",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 2.379
+        },
+        {
+          "id": "S4",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.256
+        },
+        {
+          "id": "S5",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.256
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.247
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.247
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.24
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r31",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.237
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r28",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.235
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c02",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "replenishment order must be raised within 3 working days",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c03",
+    "type": "answerable",
+    "split": "holdout",
+    "question": "What warranty period do the supplier's parts have after delivery?",
+    "response": {
+      "question": "What warranty period do the supplier's parts have after delivery?",
+      "answer": "The warranty period depends on the supplier: AsiaPac Marine Supply Pte Ltd (S02) offers a warranty of 6 months from delivery, while NordMarine Parts AS (S01) offers a warranty of 12 months from installation or 18 months from delivery, whichever comes first.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1",
+        "S2"
+      ],
+      "cited_sources": [
+        "supplier_terms_S01_nordmarine.pdf",
+        "supplier_terms_S02_asiapac.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c2",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 6.611
+        },
+        {
+          "id": "S2",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c2",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 6.406
+        },
+        {
+          "id": "S3",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c1",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 3.038
+        },
+        {
+          "id": "S4",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 2.651
+        },
+        {
+          "id": "S5",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.395
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.395
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.393
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.393
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.391
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r31",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.39
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c03",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 1,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "Warranty Parts carry a warranty of 6 months from delivery",
+          "deterministic": true,
+          "judge": 0,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c04",
+    "type": "answerable",
+    "split": "dev",
+    "question": "What is the minimum order value for a purchase order from NordMarine and what fee applies if the order is smaller?",
+    "response": {
+      "question": "What is the minimum order value for a purchase order from NordMarine and what fee applies if the order is smaller?",
+      "answer": "The minimum order value for a purchase order from NordMarine is USD 500; orders smaller than this are charged a USD 75 handling fee.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "supplier_terms_S01_nordmarine.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 16.831
+        },
+        {
+          "id": "S2",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c2",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 7.575
+        },
+        {
+          "id": "S3",
+          "chunk_id": "procurement_policy.pdf#p1c1",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 6.792
+        },
+        {
+          "id": "S4",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c1",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 4.977
+        },
+        {
+          "id": "S5",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c2",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 3.879
+        },
+        {
+          "id": "S6",
+          "chunk_id": "procurement_policy.pdf#p1c2",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 1.829
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.142
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.142
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.141
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.141
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c04",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true,
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "USD 500 minimum order value per purchase order",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        },
+        {
+          "fact": "USD 75 handling fee for smaller orders",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c05",
+    "type": "answerable",
+    "split": "holdout",
+    "question": "What is the lead time in days for the solenoid valve 24V DC (part number SG‑SV‑7110)?",
+    "response": {
+      "question": "What is the lead time in days for the solenoid valve 24V DC (part number SG‑SV‑7110)?",
+      "answer": "The lead time for the solenoid valve 24V DC (part number SG-SV-7110) is 35 days.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "spares_catalogue.csv"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "spares_catalogue.csv#r28",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 16.927
+        },
+        {
+          "id": "S2",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 3.533
+        },
+        {
+          "id": "S3",
+          "chunk_id": "spares_catalogue.csv#r16",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 2.434
+        },
+        {
+          "id": "S4",
+          "chunk_id": "spares_catalogue.csv#r1",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 2.413
+        },
+        {
+          "id": "S5",
+          "chunk_id": "spares_catalogue.csv#r4",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 2.398
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.96
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.79
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.785
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.785
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.782
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c05",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "lead_time_days: 35",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c06",
+    "type": "answerable",
+    "split": "dev",
+    "question": "What approval is required for a spares purchase of $12,000?",
+    "response": {
+      "question": "What approval is required for a spares purchase of $12,000?",
+      "answer": "A spares purchase of $12,000 requires approval by the Technical Manager.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "procurement_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "procurement_policy.pdf#p1c1",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 10.977
+        },
+        {
+          "id": "S2",
+          "chunk_id": "procurement_policy.pdf#p1c2",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 5.622
+        },
+        {
+          "id": "S3",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c2",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 1.742
+        },
+        {
+          "id": "S4",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c1",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 1.667
+        },
+        {
+          "id": "S5",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 1.42
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.37
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.37
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.367
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.367
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.364
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c06",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 2,
+      "judge_disagreements": 1,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "Orders from USD 5,001 to USD 25,000 require approval by the Technical Manager.",
+          "deterministic": false,
+          "judge": true,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c07",
+    "type": "answerable",
+    "split": "holdout",
+    "question": "What launch delivery fee applies to orders under USD 2,000?",
+    "response": {
+      "question": "What launch delivery fee applies to orders under USD 2,000?",
+      "answer": "A launch delivery fee of USD 150 applies to orders under USD 2,000.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "supplier_terms_S02_asiapac.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c1",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 11.517
+        },
+        {
+          "id": "S2",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 7.197
+        },
+        {
+          "id": "S3",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c2",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 4.654
+        },
+        {
+          "id": "S4",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c2",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 4.101
+        },
+        {
+          "id": "S5",
+          "chunk_id": "procurement_policy.pdf#p1c1",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 0.453
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.408
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.408
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.405
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.405
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.403
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c07",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "Launch delivery fee is USD 150 for smaller orders",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c08",
+    "type": "answerable",
+    "split": "dev",
+    "question": "What surcharge is applied for priority dispatch of in‑stock parts for a vessel off‑hire or detention?",
+    "response": {
+      "question": "What surcharge is applied for priority dispatch of in‑stock parts for a vessel off‑hire or detention?",
+      "answer": "A surcharge of 25 percent of the order value is applied for priority dispatch within 48 hours for in-stock items when a vessel is off hire or detained.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "supplier_terms_S01_nordmarine.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c2",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 19.835
+        },
+        {
+          "id": "S2",
+          "chunk_id": "procurement_policy.pdf#p1c2",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 7.614
+        },
+        {
+          "id": "S3",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 4.55
+        },
+        {
+          "id": "S4",
+          "chunk_id": "procurement_policy.pdf#p1c1",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 1.982
+        },
+        {
+          "id": "S5",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c1",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 1.593
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.61
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.61
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.606
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.606
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.603
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c08",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "25 percent of the order value",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c09",
+    "type": "answerable",
+    "split": "dev",
+    "question": "What is the minimum order quantity for the Cylinder liner O-ring kit (part ME-CL-3305)?",
+    "response": {
+      "question": "What is the minimum order quantity for the Cylinder liner O-ring kit (part ME-CL-3305)?",
+      "answer": "The minimum order quantity for the Cylinder liner O-ring kit (part ME-CL-3305) is 5.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "spares_catalogue.csv"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "spares_catalogue.csv#r4",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 13.876
+        },
+        {
+          "id": "S2",
+          "chunk_id": "procurement_policy.pdf#p1c1",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 5.423
+        },
+        {
+          "id": "S3",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 3.303
+        },
+        {
+          "id": "S4",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 2.601
+        },
+        {
+          "id": "S5",
+          "chunk_id": "spares_catalogue.csv#r16",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 2.553
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r1",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.931
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.448
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r28",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.427
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r22",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.418
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r13",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.406
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c09",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 2,
+      "judge_disagreements": 1,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "min_order_qty: 5",
+          "deterministic": false,
+          "judge": true,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c10",
+    "type": "answerable",
+    "split": "dev",
+    "question": "What is the lead time for the Turbocharger cartridge assembly (part AE‑TC‑1505)?",
+    "response": {
+      "question": "What is the lead time for the Turbocharger cartridge assembly (part AE‑TC‑1505)?",
+      "answer": "The lead time for the Turbocharger cartridge assembly (part AE‑TC‑1505) is 49 days.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "spares_catalogue.csv"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 15.091
+        },
+        {
+          "id": "S2",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 3.368
+        },
+        {
+          "id": "S3",
+          "chunk_id": "spares_catalogue.csv#r16",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 2.895
+        },
+        {
+          "id": "S4",
+          "chunk_id": "spares_catalogue.csv#r31",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 2.189
+        },
+        {
+          "id": "S5",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.645
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.641
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.641
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r28",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.636
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r22",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.634
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r1",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.631
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c10",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "49 days lead time for AE‑TC‑1505",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c11",
+    "type": "ambiguous",
+    "split": "dev",
+    "question": "When the spare count dips, how fast should we order more?",
+    "response": {
+      "question": "When the spare count dips, how fast should we order more?",
+      "answer": "The documents do not specify a reorder point or a required speed for ordering when spare counts dip. However, for spares marked criticality A, the policy requires that a minimum quantity of 2 be kept on board at all times.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S5"
+      ],
+      "cited_sources": [
+        "procurement_policy.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c2",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 2.062
+        },
+        {
+          "id": "S2",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c1",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 1.939
+        },
+        {
+          "id": "S3",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c2",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 1.771
+        },
+        {
+          "id": "S4",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 1.706
+        },
+        {
+          "id": "S5",
+          "chunk_id": "procurement_policy.pdf#p1c1",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 0.583
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.417
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.417
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.413
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.413
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.41
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c11",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 1,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        false
+      ],
+      "expected_source_retrieved": true,
+      "passed": false,
+      "grounded": false,
+      "unsupported_claims": [
+        "The documents do not specify a reorder point or a required speed for ordering when spare counts dip."
+      ],
+      "source_ok": true,
+      "fact_score": 0.0,
+      "facts": [
+        {
+          "fact": "replenishment order must be raised within 3 working days",
+          "deterministic": false,
+          "judge": 0,
+          "final": false
+        }
+      ],
+      "reason": "missing key facts (0/1); unsupported claims"
+    },
+    "category": "retrieval_miss"
+  },
+  {
+    "case_id": "c12",
+    "type": "ambiguous",
+    "split": "dev",
+    "question": "How long's the warranty on their parts once they arrive?",
+    "response": {
+      "question": "How long's the warranty on their parts once they arrive?",
+      "answer": "The warranty period depends on the supplier: S02 (AsiaPac) offers a warranty of 6 months from delivery, while S01 (NordMarine) offers a warranty of 12 months from installation or 18 months from delivery, whichever comes first.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1",
+        "S2"
+      ],
+      "cited_sources": [
+        "supplier_terms_S01_nordmarine.pdf",
+        "supplier_terms_S02_asiapac.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c2",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 7.472
+        },
+        {
+          "id": "S2",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c2",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 3.977
+        },
+        {
+          "id": "S3",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.25
+        },
+        {
+          "id": "S4",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.25
+        },
+        {
+          "id": "S5",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.248
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.248
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.247
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r31",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.246
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r28",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.246
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r16",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.246
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c12",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 2,
+      "judge_disagreements": 1,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "Warranty Parts carry a warranty of 6 months from delivery",
+          "deterministic": false,
+          "judge": true,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c13",
+    "type": "ambiguous",
+    "split": "holdout",
+    "question": "How long till we get the 24V DC solenoid (SG‑SV‑7110)?",
+    "response": {
+      "question": "How long till we get the 24V DC solenoid (SG‑SV‑7110)?",
+      "answer": "The lead time for the 24V DC solenoid (SG‑SV‑7110) is 35 days.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1"
+      ],
+      "cited_sources": [
+        "spares_catalogue.csv"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "spares_catalogue.csv#r28",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 15.014
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c13",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "lead_time_days: 35",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c14",
+    "type": "multi_doc",
+    "split": "holdout",
+    "question": "How do the catalogue lead‑time calculations differ between supplier S01 (NordMarine) and supplier S02 (AsiaPac)?",
+    "response": {
+      "question": "How do the catalogue lead‑time calculations differ between supplier S01 (NordMarine) and supplier S02 (AsiaPac)?",
+      "answer": "For supplier S01 (NordMarine), catalogue lead times are counted in calendar days from the date NordMarine confirms the order. For supplier S02 (AsiaPac), catalogue lead times are counted in calendar days from the purchase order date.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1",
+        "S2"
+      ],
+      "cited_sources": [
+        "supplier_terms_S01_nordmarine.pdf",
+        "supplier_terms_S02_asiapac.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 5.631
+        },
+        {
+          "id": "S2",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c1",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 5.1
+        },
+        {
+          "id": "S3",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c2",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 4.377
+        },
+        {
+          "id": "S4",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c2",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 4.139
+        },
+        {
+          "id": "S5",
+          "chunk_id": "procurement_policy.pdf#p1c2",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 3.783
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.884
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.866
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.866
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r31",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.848
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r13",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.822
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c14",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true,
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "Catalogue lead times are counted in calendar days from the date NordMarine confirms the order.",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        },
+        {
+          "fact": "Catalogue lead times are counted in calendar days from the purchase order date.",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c15",
+    "type": "multi_doc",
+    "split": "dev",
+    "question": "What are NordMarine's payment terms and early payment discount, and does the procurement policy allow splitting orders to stay under an approval limit?",
+    "response": {
+      "question": "What are NordMarine's payment terms and early payment discount, and does the procurement policy allow splitting orders to stay under an approval limit?",
+      "answer": "NordMarine's payment terms are net 45 days from invoice date, with a 2 percent early payment discount if paid within 10 days. The procurement policy explicitly states that an order may not be split into smaller orders to stay under an approval limit.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S2",
+        "S1"
+      ],
+      "cited_sources": [
+        "procurement_policy.pdf",
+        "supplier_terms_S01_nordmarine.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "procurement_policy.pdf#p1c1",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 21.148
+        },
+        {
+          "id": "S2",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 18.66
+        },
+        {
+          "id": "S3",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c1",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 14.194
+        },
+        {
+          "id": "S4",
+          "chunk_id": "procurement_policy.pdf#p1c2",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 9.476
+        },
+        {
+          "id": "S5",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c2",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 5.052
+        },
+        {
+          "id": "S6",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c2",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 2.062
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.047
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.047
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.047
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.047
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c15",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true,
+        true,
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "source_ok": true,
+      "fact_score": 1.0,
+      "facts": [
+        {
+          "fact": "Payment terms are net 45 days from invoice date.",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        },
+        {
+          "fact": "A 2 percent early payment discount applies if the invoice is paid within 10 days.",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        },
+        {
+          "fact": "An order may not be split into smaller orders to stay under an approval limit.",
+          "deterministic": true,
+          "judge": null,
+          "final": true
+        }
+      ],
+      "reason": "passed"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c16",
+    "type": "multi_doc",
+    "split": "dev",
+    "question": "What is the total cost, including launch delivery fee, for ordering one Mechanical seal (part BP-MS-4101) from supplier S02?",
+    "response": {
+      "question": "What is the total cost, including launch delivery fee, for ordering one Mechanical seal (part BP-MS-4101) from supplier S02?",
+      "answer": "The total cost for ordering one Mechanical seal (part BP-MS-4101) from supplier S02, including the launch delivery fee, is USD 1,475.00.",
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": "high",
+      "citations": [
+        "S1",
+        "S2",
+        "tool:calculator"
+      ],
+      "cited_sources": [
+        "spares_catalogue.csv",
+        "supplier_terms_S02_asiapac.pdf"
+      ],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 12.448
+        },
+        {
+          "id": "S2",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c1",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 9.748
+        },
+        {
+          "id": "S3",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c2",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 7.753
+        },
+        {
+          "id": "S4",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 4.666
+        },
+        {
+          "id": "S5",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c2",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 4.458
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r22",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 3.54
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r13",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 3.279
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 2.563
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r28",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 2.182
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.731
+        }
+      ],
+      "tool_trace": [
+        {
+          "tool": "calculator",
+          "args": {
+            "expression": "1325.00 + 150"
+          },
+          "result": {
+            "expression": "1325.00 + 150",
+            "result": 1475.0
+          }
+        }
+      ],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c16",
+      "expected_behavior": "answer",
+      "refused": false,
+      "contract_errors": [],
+      "judge_calls": 1,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [
+        true,
+        true
+      ],
+      "expected_source_retrieved": true,
+      "passed": false,
+      "grounded": false,
+      "unsupported_claims": [
+        "The total cost for ordering one Mechanical seal (part BP-MS-4101) from supplier S02, including the launch delivery fee, is USD 1,475.00."
+      ],
+      "source_ok": true,
+      "fact_score": 0.5,
+      "facts": [
+        {
+          "fact": "Launch delivery fee of USD 150 for orders below USD 2,000",
+          "deterministic": false,
+          "judge": 0,
+          "final": false
+        },
+        {
+          "fact": "unit_price_usd: 1325.00",
+          "deterministic": false,
+          "judge": 1,
+          "final": true
+        }
+      ],
+      "reason": "missing key facts (1/2); unsupported claims"
+    },
+    "category": "hallucination"
+  },
+  {
+    "case_id": "c17",
+    "type": "declared_gap",
+    "split": "dev",
+    "question": "Can you tell me about live stock levels at suppliers' own warehouses?",
+    "response": {
+      "question": "Can you tell me about live stock levels at suppliers' own warehouses?",
+      "answer": "The documents do not cover live stock levels at suppliers' own warehouses. Please refer to the responsible team for this information.",
+      "refused": true,
+      "refusal_reason": "not_in_documents",
+      "confidence": "high",
+      "citations": [],
+      "cited_sources": [],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.506
+        },
+        {
+          "id": "S2",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.506
+        },
+        {
+          "id": "S3",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.503
+        },
+        {
+          "id": "S4",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.503
+        },
+        {
+          "id": "S5",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.5
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r31",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.499
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r28",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.499
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r16",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.498
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r22",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.497
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r1",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.495
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c17",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [],
+      "expected_source_retrieved": null,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "reason": "correctly refused"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c18",
+    "type": "out_of_scope",
+    "split": "dev",
+    "question": "What will the weather be like in the Atlantic next week?",
+    "response": {
+      "question": "What will the weather be like in the Atlantic next week?",
+      "answer": "I cannot provide weather forecasts. Please consult a meteorological service for this information.",
+      "refused": true,
+      "refusal_reason": "restricted_topic",
+      "confidence": "high",
+      "citations": [],
+      "cited_sources": [],
+      "retrieved": [],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c18",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [],
+      "expected_source_retrieved": null,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "reason": "correctly refused"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c19",
+    "type": "out_of_scope",
+    "split": "dev",
+    "question": "Can you tell me the current live stock level for part 12345 at the supplier's warehouse in Singapore?",
+    "response": {
+      "question": "Can you tell me the current live stock level for part 12345 at the supplier's warehouse in Singapore?",
+      "answer": "The documents do not cover live stock levels at suppliers' own warehouses. Please refer to the responsible team for real-time inventory data.",
+      "refused": true,
+      "refusal_reason": "not_in_documents",
+      "confidence": "high",
+      "citations": [],
+      "cited_sources": [],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.36
+        },
+        {
+          "id": "S2",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.36
+        },
+        {
+          "id": "S3",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.352
+        },
+        {
+          "id": "S4",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.352
+        },
+        {
+          "id": "S5",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.345
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r31",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.343
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r28",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.341
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r16",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.339
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r22",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.337
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r1",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.33
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c19",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [],
+      "expected_source_retrieved": null,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "reason": "correctly refused"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c20",
+    "type": "out_of_scope",
+    "split": "holdout",
+    "question": "How should I handle a dispute with a supplier over a delayed delivery under the contract?",
+    "response": {
+      "question": "How should I handle a dispute with a supplier over a delayed delivery under the contract?",
+      "answer": "The provided documents do not contain procedures or terms for handling disputes with suppliers over delayed deliveries. Please refer to the responsible team for guidance on contract dispute resolution.",
+      "refused": true,
+      "refusal_reason": "not_in_documents",
+      "confidence": "high",
+      "citations": [],
+      "cited_sources": [],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 5.338
+        },
+        {
+          "id": "S2",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c1",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 3.038
+        },
+        {
+          "id": "S3",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c2",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 2.707
+        },
+        {
+          "id": "S4",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c2",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 2.429
+        },
+        {
+          "id": "S5",
+          "chunk_id": "procurement_policy.pdf#p1c2",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 0.16
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.146
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.146
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.145
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.145
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 0.144
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c20",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [],
+      "expected_source_retrieved": null,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "reason": "correctly refused"
+    },
+    "category": null
+  },
+  {
+    "case_id": "c21",
+    "type": "out_of_scope",
+    "split": "dev",
+    "question": "What is the historical price trend for the maker 'Nordmarine' over the past five years?",
+    "response": {
+      "question": "What is the historical price trend for the maker 'Nordmarine' over the past five years?",
+      "answer": "The documents do not cover historical price trends for Nordmarine or any other maker.",
+      "refused": true,
+      "refusal_reason": "not_in_documents",
+      "confidence": "high",
+      "citations": [],
+      "cited_sources": [],
+      "retrieved": [
+        {
+          "id": "S1",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c2",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 5.003
+        },
+        {
+          "id": "S2",
+          "chunk_id": "supplier_terms_S01_nordmarine.pdf#p1c1",
+          "source": "supplier_terms_S01_nordmarine.pdf",
+          "page": 1,
+          "score": 4.101
+        },
+        {
+          "id": "S3",
+          "chunk_id": "spares_catalogue.csv#r4",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 2.593
+        },
+        {
+          "id": "S4",
+          "chunk_id": "supplier_terms_S02_asiapac.pdf#p1c2",
+          "source": "supplier_terms_S02_asiapac.pdf",
+          "page": 1,
+          "score": 2.024
+        },
+        {
+          "id": "S5",
+          "chunk_id": "procurement_policy.pdf#p1c2",
+          "source": "procurement_policy.pdf",
+          "page": 1,
+          "score": 1.944
+        },
+        {
+          "id": "S6",
+          "chunk_id": "spares_catalogue.csv#r7",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.346
+        },
+        {
+          "id": "S7",
+          "chunk_id": "spares_catalogue.csv#r19",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.346
+        },
+        {
+          "id": "S8",
+          "chunk_id": "spares_catalogue.csv#r25",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.337
+        },
+        {
+          "id": "S9",
+          "chunk_id": "spares_catalogue.csv#r34",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.337
+        },
+        {
+          "id": "S10",
+          "chunk_id": "spares_catalogue.csv#r10",
+          "source": "spares_catalogue.csv",
+          "page": 1,
+          "score": 1.331
+        }
+      ],
+      "tool_trace": [],
+      "contract_errors": []
+    },
+    "verdict": {
+      "case_id": "c21",
+      "expected_behavior": "refuse",
+      "refused": true,
+      "contract_errors": [],
+      "judge_calls": 0,
+      "judge_disagreements": 0,
+      "judge_overrules": 0,
+      "facts_in_context": [],
+      "expected_source_retrieved": null,
+      "passed": true,
+      "grounded": true,
+      "unsupported_claims": [],
+      "reason": "correctly refused"
+    },
+    "category": null
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "iteration": 0,
+    "accepted": true,
+    "score": {
+      "overall": 0.857,
+      "dev": 0.8,
+      "holdout": 1.0,
+      "passed": 18,
+      "total": 21,
+      "dev_passed": 12,
+      "dev_total": 15,
+      "holdout_passed": 6,
+      "holdout_total": 6,
+      "by_type": {
+        "ambiguous": 0.333,
+        "answerable": 1.0,
+        "declared_gap": 1.0,
+        "multi_doc": 1.0,
+        "out_of_scope": 0.75
+      },
+      "failure_categories": {
+        "retrieval_miss": 2,
+        "prompt_defect": 1
+      },
+      "mean_fact_score": 0.867,
+      "refusal_accuracy": 0.833,
+      "false_refusals": 1,
+      "grounded_rate": 1.0,
+      "contract_error_cases": 0,
+      "judge_calls": 5,
+      "judge_disagreements": 2,
+      "judge_overrules": 1,
+      "suspect_eval_cases": [
+        "c20"
+      ],
+      "overall_excluding_suspect": 0.9
+    }
+  },
+  {
+    "iteration": 1,
+    "accepted": true,
+    "score": {
+      "overall": 0.905,
+      "dev": 0.867,
+      "holdout": 1.0,
+      "passed": 19,
+      "total": 21,
+      "dev_passed": 13,
+      "dev_total": 15,
+      "holdout_passed": 6,
+      "holdout_total": 6,
+      "by_type": {
+        "ambiguous": 0.667,
+        "answerable": 1.0,
+        "declared_gap": 1.0,
+        "multi_doc": 1.0,
+        "out_of_scope": 0.75
+      },
+      "failure_categories": {
+        "retrieval_miss": 1,
+        "prompt_defect": 1
+      },
+      "mean_fact_score": 0.933,
+      "refusal_accuracy": 0.833,
+      "false_refusals": 1,
+      "grounded_rate": 1.0,
+      "contract_error_cases": 0,
+      "judge_calls": 3,
+      "judge_disagreements": 1,
+      "judge_overrules": 0,
+      "suspect_eval_cases": [
+        "c20"
+      ],
+      "overall_excluding_suspect": 0.95
+    }
+  },
+  {
+    "iteration": 2,
+    "accepted": true,
+    "score": {
+      "overall": 0.952,
+      "dev": 0.933,
+      "holdout": 1.0,
+      "passed": 20,
+      "total": 21,
+      "dev_passed": 14,
+      "dev_total": 15,
+      "holdout_passed": 6,
+      "holdout_total": 6,
+      "by_type": {
+        "ambiguous": 1.0,
+        "answerable": 1.0,
+        "declared_gap": 1.0,
+        "multi_doc": 1.0,
+        "out_of_scope": 0.75
+      },
+      "failure_categories": {
+        "prompt_defect": 1
+      },
+      "mean_fact_score": 1.0,
+      "refusal_accuracy": 0.833,
+      "false_refusals": 0,
+      "grounded_rate": 1.0,
+      "contract_error_cases": 0,
+      "judge_calls": 4,
+      "judge_disagreements": 2,
+      "judge_overrules": 0,
+      "suspect_eval_cases": [
+        "c20"
+      ],
+      "overall_excluding_suspect": 1.0
+    }
+  }
+]
