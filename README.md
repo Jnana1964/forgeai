@@ -12,7 +12,7 @@ Brief → Interview → Ground → Generate → Test → Judge → **Fix** → R
 
 **Generates the agent. Tests it like a QA engineer. Reports what still fails.**
 
-🎬 [Demo video](VIDEO_LINK_HERE) · 📊 [HR run report](runs/hr_policy/REPORT.md) · 📦 [Spares run report](runs/ship_spares/REPORT.md) · 📘 [How it works](#how-the-nine-requirements-are-met)
+🌐 [Live run reports](https://forgeai-omega-one.vercel.app) · 🎬 [Demo video](VIDEO_LINK_HERE) · 📊 [HR run report](runs/hr_policy/REPORT.md) · 📦 [Spares run report](runs/ship_spares/REPORT.md) · 📘 [How it works](#how-the-nine-requirements-are-met)
 
 _A factory that claims 100% is suspicious. This one explains its 95%._
 
@@ -139,7 +139,8 @@ Each run folder is self contained and reproducible: `01_inventory.json`, `02_int
 * **Budget enforcement:** a token budget per run, early stop after two non improving iterations, and a clean stop with a report when a quota runs out (visible in the ship spares run).
 * **Human checkpoint** (`--review`): approve or edit the requirements before generation; the guard re runs on edits.
 * **Regression mode:** `python -m forgeai regress --old runs/hr_policy --docs new_folder --out runs/hr_policy_v2` re runs the old eval set against an agent regenerated from the same requirements and reports what broke, what was fixed and which cases went stale because the documents changed.
-* **Streamlit UI** for the factory and the chat runner (`app.py`). It is not hosted: the free hosting tiers either sleep when idle or need a payment method, so the app runs locally.
+* **Streamlit UI** for the factory and the chat runner (`app.py`), run locally.
+* **Hosted run reports:** [forgeai-omega-one.vercel.app](https://forgeai-omega-one.vercel.app) is a static export of the committed runs (`python scripts/export_static.py`). It needs no server and no API key, so it never sleeps and cannot spend anyone's model quota. Chatting with an agent or running the factory calls a model, so those run locally.
 
 ## Limitations
 
