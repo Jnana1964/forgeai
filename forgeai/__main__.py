@@ -91,7 +91,7 @@ def cmd_build(args) -> int:
 def cmd_chat(args) -> int:
     from .chat import repl
 
-    repl(args.definition, _settings(args), args.question)
+    repl(args.definition, _settings(args), args.question, model_override=args.agent_model)
     return 0
 
 

@@ -9,13 +9,16 @@ from .config import Settings
 from .llm import LLMSet
 
 
-def load_agent(definition_path: str | Path, settings: Settings) -> Agent:
+def load_agent(definition_path: str | Path, settings: Settings, model_override: str | None = None) -> Agent:
+    """Runs the agent on the model in its definition, unless model_override is given (e.g. that model's quota is used up)."""
     path = Path(definition_path)
     if path.is_dir():
         path = path / "agent_definition.json"
     defn = json.loads(path.read_text(encoding="utf-8"))
     spec = defn.get("model", {}).get("spec")
-    if spec and not settings.agent_model.startswith("mock:"):
+    if model_override:
+        settings = settings.with_overrides(agent_model=model_override)
+    elif spec and not settings.agent_model.startswith("mock:"):
         settings = settings.with_overrides(agent_model=spec)
     llms = LLMSet(settings)
     return Agent(defn, path.parent, llms.agent)
@@ -42,13 +45,13 @@ def format_reply(r: dict) -> str:
     return "\n".join(lines)
 
 
-def repl(definition_path: str, settings: Settings, question: str | None = None) -> None:
-    agent = load_agent(definition_path, settings)
+def repl(definition_path: str, settings: Settings, question: str | None = None, model_override: str | None = None) -> None:
+    agent = load_agent(definition_path, settings, model_override)
     d = agent.defn
     if question:
         print(format_reply(agent.ask(question)))
         return
-    print(f"\n{d['name']}  (definition v{d['lineage']['version']}, tools: {', '.join(t['name'] for t in d['tools']) or 'none'}, {len(agent.docs)} documents)")
+    print(f"\n{d['name']}  (model {agent.llm.name}, definition v{d['lineage']['version']}, tools: {', '.join(t['name'] for t in d['tools']) or 'none'}, {len(agent.docs)} documents)")
     print("Type your question. Commands: :sources, :reset, :quit\n")
     history: list[dict] = []
     while True:
